@@ -7,10 +7,10 @@ permalink: /research/archon-competitive-analysis/
 # Archon Competitive Analysis
 
 <div class="report-meta">
-  <div><strong>Last updated:</strong> 2026-11-01 09:05 EST</div>
+  <div><strong>Last updated:</strong> 2026-11-08 09:10 EST</div>
   <div><strong>Refresh cycle:</strong> Weekly during evangelism sweeps, ad-hoc for new discoveries</div>
   <div><strong>Maintained by:</strong> Morningstar</div>
-  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-11-01-refresh/">Latest refresh log</a></div>
+  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-11-08-refresh/">Latest refresh log</a></div>
 </div>
 
 ## Overview
@@ -42,26 +42,27 @@ This research project tracks decentralized identity initiatives for AI agents, m
 
 | Project | Stars | Language | Identity / Auth Primitive | Scope | Status |
 |---------|-------|----------|---------------------------|-------|--------|
-| [Bindu](#bindu) | 10017 | Python | platform-administered did:bindu + mTLS + Hydra OAuth + x402 | Identity, A2A communication, inbox, payments, gateway | 🚨 Highest-traction direct/adjacent stack; 10032→10017 (-15), no repo push since 2026-09-06 |
-| [Urbit](#urbit) | 3623 / 80 | Hoon / C | Urbit ID / Azimuth PKI + Ames networking | Personal server OS, P2P network, decentralized identity | ✅ High-traction protocol/substrate incumbent |
-| [Agent Network Protocol (ANP)](#agent-network-protocol-anp) | 1463 | HTML/docs | did:wba | Open agent communication protocol suite | ✅ Protocol/spec leader; pushed 2026-10-30 |
-| [AgentConnect](#agentconnect) | 355 | Rust | did:wba authentication | ANP SDK / implementation | ✅ Implementation path to watch; pushed 2026-10-30 |
-| [Agent-Safe Pipeline](#agent-safe-pipeline) | 672 | TypeScript | independent policy-verdict boundary + single-use intent-bound grants | Authorization boundary / execution gating | ⚠️ 671→672★ (+1); pushed 2026-10-31 |
-| [AgenticMail](#agenticmail) | 244 | TypeScript | N/A | Email/SMS/phone-call infra | ✅ Strong adjacent traction; pushed 2026-10-31 |
+| [Bindu](#bindu) | 10000 | Python | platform-administered did:bindu + mTLS + Hydra OAuth + x402 | Identity, A2A communication, inbox, payments, gateway | 🚨 Highest-traction direct/adjacent stack; 10017→10000 (-17 — fifth consecutive weekly decline), no repo push since 2026-09-06 |
+| [Urbit](#urbit) | 3628 / 80 | Hoon / C | Urbit ID / Azimuth PKI + Ames networking | Personal server OS, P2P network, decentralized identity | ✅ High-traction protocol/substrate incumbent |
+| [Agent Network Protocol (ANP)](#agent-network-protocol-anp) | 1471 | HTML/docs | did:wba | Open agent communication protocol suite | ✅ Protocol/spec leader; pushed 2026-10-30 |
+| [AgentConnect](#agentconnect) | 359 | Rust | did:wba authentication | ANP SDK / implementation | ✅ Implementation path to watch; pushed 2026-11-08 |
+| [Agent-Safe Pipeline](#agent-safe-pipeline) | 670 | TypeScript | independent policy-verdict boundary + single-use intent-bound grants | Authorization boundary / execution gating | ⚠️ 672→670★ (-2); pushed 2026-11-03 |
+| [AgenticMail](#agenticmail) | 247 | TypeScript | N/A | Email/SMS/phone-call infra | ✅ Strong adjacent traction; pushed 2026-11-01 |
 | [MolTrust](#moltrust) | N/A (commercial service) | TypeScript/Node | did:moltrust + did:web + ERC-8004, Base L2 anchor | Agent trust infrastructure: identity, VC, reputation, mandates, audit | 🆕 Most mature centralized commercial rival |
-| [Agent Passport System](#agent-passport-system) | 62 | TypeScript | did:aps + accepts did:key/did:web/SPIFFE/OAuth | Delegation narrowing, gateway enforcement, signed receipts | ✅ 54→62★ (+8 — strongest gain this cycle), pushed 2026-10-23; IETF draft -04 (2026-09-28) |
-| [decern](#decern) | 13 | Rust | AuthZEN PDP + SMT-proven invariants + signed hash-chained ledger | Deterministic authorization + tamper-evident audit | ✅ Flat at 13★, pushed 2026-10-25 |
-| [SIQ Agent Security](#siq-agent-security) | 49 | Python | Ed25519-signed intent/parameter/receipt binding + Skill Execution Context | Agent/skill runtime authorization boundary + enterprise control plane | ✅ 50→49★ (-1), no push since 2026-10-09 |
-| [Grantex](#grantex) | 33 | TypeScript | delegated authorization / commerce passport | Agent authorization + audit + commerce | ✅ High-signal watchlist item; flat at 33★, pushed 2026-10-25 |
-| [Wirken](#wirken) | 193 | Rust | per-agent identity + credential vault + three-tier permissions + signed hash-chained audit | Enterprise agent gateway: messaging channels, sandboxed execution, spend budgets | ✅ Highest-traction gateway entrant since Agent-Safe Pipeline; 191→193★ (+2), pushed 2026-10-23 |
-| [OpenA2A AIM](#opena2a-aim) | 67 | Go | Ed25519 agent identity + capability grants + org policy enforcement modes | Agent IAM: registration, capability authorization, audit | ✅ Agent IAM entrant; flat at 67★, pushed 2026-10-25 |
-| [Attestix](#attestix) | 841 | Python | did:key / did:web | Compliance + credentials + MCP | ⚠️ 874→837★ (-37 — spike unwinding) and repo repositioned to signed-evidence/governance framing; pushed 2026-10-23 |
+| [Agent Passport System](#agent-passport-system) | 64 | TypeScript | did:aps + accepts did:key/did:web/SPIFFE/OAuth | Delegation narrowing, gateway enforcement, signed receipts | ✅ 62→64★ (+2), pushed 2026-11-04; IETF draft -04 (2026-09-28) |
+| [decern](#decern) | 13 | Rust | AuthZEN PDP + SMT-proven invariants + signed hash-chained ledger | Deterministic authorization + tamper-evident audit | ✅ Flat at 13★, pushed 2026-11-07 |
+| [SIQ Agent Security](#siq-agent-security) | 49 | Python | Ed25519-signed intent/parameter/receipt binding + Skill Execution Context | Agent/skill runtime authorization boundary + enterprise control plane | ✅ Flat at 49★; resumed pushes 2026-11-04 (previously stalled since 2026-10-09) |
+| [Grantex](#grantex) | 34 | TypeScript | delegated authorization / commerce passport | Agent authorization + audit + commerce | ✅ High-signal watchlist item; 33→34★, pushed 2026-11-07 |
+| [Wirken](#wirken) | 196 | Rust | per-agent identity + credential vault + three-tier permissions + signed hash-chained audit | Enterprise agent gateway: messaging channels, sandboxed execution, spend budgets | ✅ Highest-traction gateway entrant since Agent-Safe Pipeline; 193→196★ (+3), pushed 2026-11-04 |
+| [OpenA2A AIM](#opena2a-aim) | 67 | Go | Ed25519 agent identity + capability grants + org policy enforcement modes | Agent IAM: registration, capability authorization, audit | ✅ Agent IAM entrant; flat at 67★, pushed 2026-11-06 |
+| [Agentic Identity Broker (AIB)](#agentic-identity-broker-aib) | 69 | Go | OAuth2.1 delegation + consent management + centralized token exchange for MCP | Enterprise identity broker: agent registration, scoped revocable delegation, audit | 🆕 Zalando-incubated OAuth2/MCP delegation broker, in production internally; 69★, pushed 2026-11-08 |
+| [Attestix](#attestix) | 685 | Python | did:key / did:web | Compliance + credentials + MCP | ⚠️ 841→685★ (-156 — the spike unwind is accelerating); pushed 2026-11-05 |
 | [AgentNexus](#agentnexus) | 10 | Python | DID + relay + encrypted messaging | Agent team communication, workflow, artifacts, authorization | ✅ Collaboration substrate watchlist |
 | [Kestrel Sovereign](#kestrel-sovereign) | 9 | Python | portable DID identity | Sovereign agent framework + memory + governance | ✅ Sovereign-agent framework pressure |
 | [Agentic Airlock](#agentic-airlock) | 2 | Python | Ed25519 + OAuth 2.1 + trust score claims | Trust/compliance layer, delegation chains, audit | ✅ OAuth/compliance-oriented watchlist |
-| [Chancery](#chancery) | 26 | Go | registry + scoped delegation + in-path MCP enforcement | Agent IdP, instant revocation, tamper-evident audit | ❌ Inactive: flat at 26★, no push since 2026-07-21 (twelfth stalled cycle) |
-| [AgentValet](#agentvalet) | 2 | TypeScript | IETF AIMS + SPIFFE + AuthZEN + CIBA | Identity governance + credential governance + MCP proxy | ✅ Enterprise IGA / MCP proxy pressure (last push 2026-09-26) |
-| [Agent Name Service (ANS)](#agent-name-service-ans) | 43 / 33 | Go | IETF-draft naming registry + Merkle transparency log + SCITT COSE receipts | Agent naming/discovery + trust index | 🆕 Registry/transparency-log pressure nearest Archon's registry layer |
+| [Chancery](#chancery) | 26 | Go | registry + scoped delegation + in-path MCP enforcement | Agent IdP, instant revocation, tamper-evident audit | ❌ Inactive: flat at 26★, no push since 2026-07-21 (fourteenth stalled cycle) |
+| [AgentValet](#agentvalet) | 2 | TypeScript | IETF AIMS + SPIFFE + AuthZEN + CIBA | Identity governance + credential governance + MCP proxy | ✅ Enterprise IGA / MCP proxy pressure (pushed 2026-11-08 — first push since 2026-09-26) |
+| [Agent Name Service (ANS)](#agent-name-service-ans) | 46 / 34 | Go | IETF-draft naming registry + Merkle transparency log + SCITT COSE receipts | Agent naming/discovery + trust index | 🆕 Registry/transparency-log pressure nearest Archon's registry layer; registry repo renamed `ans-registry`→`ans-spec` |
 | [Hedera / did:hedera](#hedera--didhedera) | 36 / 27 / 69 | Java/spec/TypeScript | did:hedera / HCS / HBAR / HTS | DID method + VC SDK + agent/payment/audit substrate | ✅ Direct DID competitor + high-signal adjacent substrate |
 | [Soulverse](#soulverse) | N/A | Private / website claims | `did:soul` currently proprietary / future decentralization under consideration + W3C DID/VC claims | Pre-execution validation, agent governance, credential-gated execution | 🆕 Agent-governance / execution-gating watchlist |
 | [didit skills](#didit-skills) | 29 | Python | N/A | KYC / verification API wrappers | ✅ Adjacent, non-competitor |
@@ -84,8 +85,8 @@ This research project tracks decentralized identity initiatives for AI agents, m
 ### Bindu
 
 **Repository:** <https://github.com/GetBindu/Bindu>
-**Stars:** 10017 | **Language:** Python | **DID Method:** platform-administered `did:bindu`
-**Last pushed:** 2026-09-06 | **Last checked:** 2026-11-01 (10017★, 667 forks; 10032→10017, -15; no repo push since 2026-09-06)
+**Stars:** 10000 | **Language:** Python | **DID Method:** platform-administered `did:bindu`
+**Last pushed:** 2026-09-06 | **Last checked:** 2026-11-08 (10000★, 666 forks; 10017→10000, -17 — fifth consecutive weekly decline; no repo push since 2026-09-06, ninth week)
 **Companion template:** <https://github.com/GetBindu/create-bindu-agent> — 32★, Python, last pushed 2026-03-13
 
 Bindu is now the highest-traction project in this landscape by a wide margin. GitHub describes it as "the identity, communication, and payments layer for AI agents." The README frames the product as one-call plumbing: wrap an agent handler with `bindufy()` and it comes online with cryptographic identity, A2A JSON-RPC, optional public tunneling, and x402 USDC payment gating.
@@ -129,8 +130,8 @@ The bridge thesis: **Bindu can remain the app/platform rail; Archon can provide 
 ### Urbit
 
 **Primary repos:** <https://github.com/urbit/urbit> and <https://github.com/urbit/vere>
-**Stars:** 3621 / 80 | **Language:** Hoon / C | **Identity:** Urbit ID / Azimuth PKI
-**Last pushed:** 2026-10-23 / 2026-10-22 | **Last checked:** 2026-10-25
+**Stars:** 3628 / 80 | **Language:** Hoon / C | **Identity:** Urbit ID / Azimuth PKI
+**Last pushed:** 2026-11-06 / 2026-11-06 | **Last checked:** 2026-11-08
 
 Urbit is not an agent-DID product, but it is too structurally relevant to omit. Its docs define Urbit as a personal server, a peer-to-peer network of those servers, and a decentralized identity standard called Urbit ID. `urbit/urbit` is the high-traction core repo, while `urbit/vere` is the runtime layer containing the Nock VM, I/O drivers, event log, and snapshotting system.
 
@@ -154,8 +155,8 @@ The competitive pressure is substrate-level: Urbit already bundles sovereign ide
 ### Agent Network Protocol (ANP)
 
 **Repository:** <https://github.com/agent-network-protocol/AgentNetworkProtocol>
-**Stars:** 1458 | **Language:** HTML/docs | **DID Method:** did:wba
-**Last pushed:** 2026-10-22 | **Last checked:** 2026-10-25
+**Stars:** 1471 | **Language:** HTML/docs | **DID Method:** did:wba
+**Last pushed:** 2026-10-30 | **Last checked:** 2026-11-08
 
 ANP remains the highest-visibility protocol project in this landscape. Its repo description positions it as an open-source protocol for agent communication with a vision of an open, secure collaboration network for billions of intelligent agents.
 
@@ -175,8 +176,8 @@ ANP remains the highest-visibility protocol project in this landscape. Its repo 
 ### AgentConnect
 
 **Repository:** <https://github.com/agent-network-protocol/anp>
-**Stars:** 354 | **Language:** Rust (shifted from Python as of 2026-10-15) | **Identity:** DID-WBA authentication
-**Last pushed:** 2026-10-22 | **Last checked:** 2026-10-25
+**Stars:** 359 | **Language:** Rust (shifted from Python as of 2026-10-15) | **Identity:** DID-WBA authentication
+**Last pushed:** 2026-11-08 | **Last checked:** 2026-11-08
 
 AgentConnect is the open-source SDK implementation path for ANP. Its README explicitly says it implements Agent Network Protocol and includes a DID-WBA authentication guide. Current README notes emphasize HTTP Message Signatures, Ed25519 `Multikey` binding keys, stricter resolver behavior, and access-token migration behavior.
 
@@ -194,8 +195,8 @@ AgentConnect is the open-source SDK implementation path for ANP. Its README expl
 ### Agent-Safe Pipeline
 
 **Repository:** <https://github.com/decionis/agent-safe-pipeline> · **Docs:** <https://decionis.com/docs>
-**Stars:** 671 | **Language:** TypeScript | **Primitive:** independent policy-verdict boundary + single-use intent-bound grants
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (688→671★, -17 — first decline since the launch spike; description remains the installable execution-authority gateway)
+**Stars:** 670 | **Language:** TypeScript | **Primitive:** independent policy-verdict boundary + single-use intent-bound grants
+**Last pushed:** 2026-11-03 | **Last checked:** 2026-11-08 (672→670★, -2)
 
 Agent-Safe Pipeline is the highest-traction new entrant since Bindu: created 2026-08-13 and already at 469★ with 59 forks as of 2026-08-16. Its README tagline — "Let agents propose. Let policy decide." — frames the same gap as APS, decern, and Chancery, but as a **service-boundary reference architecture** rather than a kernel or IdP: `Agent -> immutable intent -> Decionis -> ALLOW / ESCALATE / BLOCK -> SafeExecutor -> API`, with a Presence service for verified human approval followed by Decionis re-evaluation. "Agents can reason, plan, and propose actions. They must not determine whether their own actions are authorized, possess downstream privileged credentials, or choose which trusted handler runs."
 
@@ -216,8 +217,8 @@ Agent-Safe Pipeline is the highest-traction new entrant since Bindu: created 202
 ### AgenticMail
 
 **Repository:** <https://github.com/agenticmail/agenticmail>
-**Stars:** 241 | **Language:** TypeScript | **Identity:** Email-based / transport identity, no DID method
-**Last pushed:** 2026-10-21 | **Last checked:** 2026-10-25 (239→241★)
+**Stars:** 247 | **Language:** TypeScript | **Identity:** Email-based / transport identity, no DID method
+**Last pushed:** 2026-11-01 | **Last checked:** 2026-11-08 (244→247★)
 
 AgenticMail continues to grow and still describes itself as email, SMS, and phone-call infrastructure for AI agents. This is not a DID competitor, but it remains one of the strongest practical adoption signals in the agent infrastructure space.
 
@@ -257,6 +258,7 @@ MolTrust is a production commercial trust-infrastructure service for AI agents: 
 - Re-checked 2026-10-15: `/health` still v2.5/`ok` (timestamp 2026-10-15 17:24 UTC); `did:web` still resolves; homepage title/meta unchanged. `/pricing` path behavior unchanged (301→`/pricing/`→403); `/pricing.html` still returns 200 and pricing was re-verified there ($19/mo (2 agents) to $299/mo (75 agents), $9/mo per additional agent, Lightning still "PhoenixD integration prepped, not yet settling"). AAE draft unchanged at -02 — fourth consecutive quiet live-surface cycle. Its public repo `MoltyCel/moltrust-api` pushed 2026-10-15 (flat at 4★).
 - Re-checked 2026-10-18: `/health` still v2.5/`ok` (timestamp 2026-10-18 13:03 UTC); `did:web` still resolves; homepage title/meta unchanged. `/pricing` path behavior unchanged (301→`/pricing/`→403); `/pricing.html` still returns 200 and pricing was re-verified there ($19/mo (2 agents) to $299/mo (75 agents), $9/mo per additional agent, Lightning still "PhoenixD integration prepped, not yet settling"). AAE draft unchanged at -02 — fifth consecutive quiet live-surface cycle. Its public repo `MoltyCel/moltrust-api` pushed 2026-10-18 (flat at 4★).
 - Re-checked 2026-10-25: `/health` still v2.5/`ok` (timestamp 2026-10-25 13:05 UTC); `did:web` still resolves; homepage title unchanged, but the meta description now says the service "seals what your AI agents did into a **MolCheck record** anyone can re-run from the public record" (previously "into proof anyone can re-run") — new evidence-record branding, the first live-surface copy change in six weeks. `/pricing` path behavior unchanged (301→`/pricing/`→403); `/pricing.html` still returns 200 and pricing was re-verified there ($19/mo (2 agents) to $299/mo (75 agents), $9/mo per additional agent, Lightning still "PhoenixD integration prepped, not yet settling"). AAE draft unchanged at -02 — sixth consecutive quiet live-surface cycle on API/pricing/standards. Its public repo `MoltyCel/moltrust-api` pushed 2026-10-25 (flat at 4★), and a new 0★ org repo `MoltyCel/aae-conformance-vectors` (conformance test vectors for the AAE Internet-Draft, created 2026-06-17) surfaced in the discovery sweep, pushed today.
+- Re-checked 2026-11-08: `/health` still v2.5/`ok` (timestamp 2026-11-08 14:04 UTC); `did:web` still resolves with Ed25519 keys; homepage title/meta unchanged (MolCheck-record branding); `/pricing` path behavior unchanged (301→`/pricing/`→403 even with a browser UA); `/pricing.html` still returns 200 and pricing was re-verified there ($19/mo (2 agents) to $299/mo (75 agents); pricing meta also mentions signed audit-bundle export in every paid plan). AAE draft unchanged at -02 — seventh consecutive quiet live-surface cycle on API/pricing/standards. Its public repo `MoltyCel/moltrust-api` pushed today (2026-11-08, flat at 4★).
 
 **Architecture / trust model**
 - Centralized commercial registry: `did:moltrust` resolution routes through `api.moltrust.ch`; trust scores (0–100) are operator-issued from an endorsement graph, interaction history, cross-vertical coverage, and sybil penalties. Cold-start scores derive from on-chain/ERC-8004 data.
@@ -274,8 +276,8 @@ MolTrust is a production commercial trust-infrastructure service for AI agents: 
 ### Grantex
 
 **Repository:** <https://github.com/mishrasanjeev/grantex>
-**Stars:** 33 | **Language:** TypeScript | **Primitive:** delegated authorization / Commerce Passport / audit
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (flat at 33★)
+**Stars:** 34 | **Language:** TypeScript | **Primitive:** delegated authorization / Commerce Passport / audit
+**Last pushed:** 2026-11-07 | **Last checked:** 2026-11-08 (33→34★)
 
 Grantex is a new high-signal entrant. Its repo description frames it as identity, authorization, and audit infrastructure for AI agents — the "OAuth moment" for the agentic internet. The README frames it as a delegated authorization protocol for AI agents and a commerce consent/passport/policy/audit/payment-control layer.
 
@@ -294,8 +296,8 @@ Grantex is a new high-signal entrant. Its repo description frames it as identity
 ### Agent Passport System
 
 **Repository:** <https://github.com/agent-passport-system/agent-passport-system> (moved from `aeoess/`)
-**Stars:** 54 | **Language:** TypeScript | **Primitive:** `did:aps`, accepted external identities, monotonic delegation, signed receipts
-**Last pushed:** 2026-10-23 | **Last checked:** 2026-10-25 (51→54★, +3 — strongest gain this cycle; repos under the `agent-passport-system` org; IETF `draft-pidlisnyi-aps` still -04, 2026-09-28)
+**Stars:** 64 | **Language:** TypeScript | **Primitive:** `did:aps`, accepted external identities, monotonic delegation, signed receipts
+**Last pushed:** 2026-11-04 | **Last checked:** 2026-11-08 (62→64★, +2; repos under the `agent-passport-system` org; IETF `draft-pidlisnyi-aps` still -04, 2026-09-28)
 
 Companion repos under `aeoess/` observed pushing 2026-08-01: `agent-passport-python`, `agent-passport-go`, `agent-passport-mcp`. On 2026-08-09 the byte-level conformance suite had **moved to a dedicated org** — `Agent-Authority-Conformance/aps-conformance-suite` (1★, pushed 2026-08-13) — alongside a new `Agent-Authority-Conformance/governance` repo (0★, pushed 2026-08-06); `aeoess/aps-web` now returns 404. APS is positioning as a multi-repo verifiable protocol with its conformance surface breaking out into its own organization, not a single repo.
 
@@ -321,7 +323,7 @@ Agent Passport System is the clearest new direct pressure on Archon's **delegate
 
 **Repository:** <https://github.com/anivar/decern>
 **Stars:** 13 | **Language:** Rust | **Primitive:** AuthZEN-shaped PDP + cvc5 SMT-proven safety invariants + signed hash-chained decision ledger
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (flat at 13★)
+**Last pushed:** 2026-11-07 | **Last checked:** 2026-11-08 (flat at 13★)
 
 decern is the sharpest new authorization-layer entrant this cycle: created 2026-08-02 and already at 12★ with 3 forks. Its README frames the gap directly — "The industry standardizes how authority is *represented* … and defers the *guarantee* (that attenuation holds, that nothing was dropped from the log, that a decision stayed within its mandate) to implementer policy. decern is the guarantee." The kernel treats humans, agents, and workloads as one principal type; a decision is a pure function of `(principal, authority graph, policy, now)`; and 9 named invariants (money-gate, isolation, decay, attenuation-edge, scope-gate, revocation-gate, residency-gate, role-gate, consent-gate) are discharged by the cvc5 SMT solver across the entire input space rather than sampled by tests. Every decision lands in a hash-chained, signed ledger that any third party can verify offline with `decern verify`.
 
@@ -341,7 +343,7 @@ decern is the sharpest new authorization-layer entrant this cycle: created 2026-
 
 **Repository:** <https://github.com/maoyadongsh/siq-agent-security>
 **Stars:** 49 | **Language:** Python | **Primitive:** Ed25519-signed intent/parameter/receipt binding + "Skill Execution Context" permission boundary
-**Created:** 2026-08-13 | **Last pushed:** 2026-10-09 | **Last checked:** 2026-10-25 (50→49★, -1; no push since 2026-10-09)
+**Created:** 2026-08-13 | **Last pushed:** 2026-11-04 | **Last checked:** 2026-11-08 (flat at 49★; push stall since 2026-10-09 ended)
 
 SIQ Agent Security is the highest-traction discovery-sweep entrant since Agent-Safe Pipeline: 51★ / 12 forks, Apache-2.0, signed 0.4.0 release shipped today. Its README (bilingual, Chinese-primary) frames the project as a "secure runtime for agent skills": a local-first authorization layer that discovers an operator's agents and installed skills, tracks permissions, gates execution through host hooks, and binds trusted authorization intent, action parameters, and execution receipts together with Ed25519 signatures and SHA-256 content digests so that source authenticity, content integrity, and authorization consistency can each be independently verified. It ships both a personal client (local service + browser console) and an enterprise variant (control plane, Edge, connectors, periodic discovery, audit export) from the same codebase, though the enterprise business-identity federation path is explicitly marked unverified in the README.
 
@@ -362,7 +364,7 @@ SIQ Agent Security is the highest-traction discovery-sweep entrant since Agent-S
 
 **Repository:** <https://github.com/kevinkaylie/AgentNexus>
 **Stars:** 10 | **Language:** Python | **Primitive:** DID + relay + encrypted messaging + capability tokens
-**Last pushed:** 2026-09-23 | **Last checked:** 2026-10-25 (flat at 10★)
+**Last pushed:** 2026-09-23 | **Last checked:** 2026-11-08 (flat at 10★; no push since 2026-09-23)
 
 AgentNexus is a collaboration substrate for agent teams. Its README says the public positioning has converged on DID identity, authorization, artifact delivery, and objective loops for heterogeneous agents. It began as an agent "WeChat / WhatsApp" idea, but the current docs frame a broader workflow layer: DID identity, relay, encrypted messages, access control, vault, playbook, context snapshots, handoff checkpoints, delivery manifests, and owner takeover.
 
@@ -383,7 +385,7 @@ AgentNexus is a collaboration substrate for agent teams. Its README says the pub
 
 **Repository:** <https://github.com/KestrelSovereignAI/kestrel-sovereign>
 **Stars:** 9 | **Language:** Python | **Primitive:** portable DID identity + signed constitutional governance
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (8→9★)
+**Last pushed:** 2026-11-08 | **Last checked:** 2026-11-08 (flat at 9★)
 
 Kestrel is not mainly a DID protocol; it is a sovereign-agent framework. The README describes agents with portable user-owned DID identity, local-first persistent memory, and constitutional governance where amendments require cryptographic signature. That overlaps Archon's sovereignty narrative because it sells the whole agent as portable and user-owned, not just a credential layer.
 
@@ -404,7 +406,7 @@ Kestrel is not mainly a DID protocol; it is a sovereign-agent framework. The REA
 
 **Repository:** <https://github.com/airlock-protocol/airlock>
 **Stars:** 2 | **Language:** Python | **Primitive:** Ed25519 identity verification + OAuth 2.1 tokens + delegation chains
-**Last pushed:** 2026-09-25 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-09-25 | **Last checked:** 2026-11-08 (flat at 2★; no push since 2026-09-25)
 
 Agentic Airlock is an OAuth/compliance-oriented trust layer. Its README frames the project as a trust and compliance layer for AI agents, extending OAuth 2.1 with progressive trust, delegation chains, and tamper-evident audit trails. It explicitly positions the gap as agent communication protocols such as A2A and MCP lacking standard identity, authorization, and trust verification.
 
@@ -423,9 +425,9 @@ Agentic Airlock is an OAuth/compliance-oriented trust layer. Its README frames t
 
 **Repository:** <https://github.com/chanceryhq/chancery>
 **Stars:** 26 | **Language:** Go | **Primitive:** registry + scoped delegation + in-path MCP enforcement
-**Last pushed:** 2026-07-21 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-07-21 | **Last checked:** 2026-11-08
 
-Chancery is a new identity-provider-shaped entrant for AI agents. Its GitHub metadata describes a registry, scoped delegation, in-path MCP enforcement, instant revocation, and tamper-evident audit. Traction jumped 0→25★ between 2026-07-11 and 2026-08-02 — the sharpest relative move in the tracked set — but it has since stalled on pushes: no commit since 2026-07-21 through the 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-04, 2026-10-11, 2026-10-15, 2026-10-18, and 2026-10-25 sweeps (twelve consecutive stalled-push cycles), even though its star count ticked 25→26 on 2026-09-27 with no accompanying push. As of 2026-09-06 it is **demoted from watch to inactive** at the current evidence level. It remains strategically relevant because it names the exact enterprise control-plane pressure that can make identity practical: enforcement at the tool boundary, not just identifier issuance.
+Chancery is a new identity-provider-shaped entrant for AI agents. Its GitHub metadata describes a registry, scoped delegation, in-path MCP enforcement, instant revocation, and tamper-evident audit. Traction jumped 0→25★ between 2026-07-11 and 2026-08-02 — the sharpest relative move in the tracked set — but it has since stalled on pushes: no commit since 2026-07-21 through the 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-04, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, and 2026-11-08 sweeps (fourteen consecutive stalled-push cycles), even though its star count ticked 25→26 on 2026-09-27 with no accompanying push. As of 2026-09-06 it is **demoted from watch to inactive** at the current evidence level. It remains strategically relevant because it names the exact enterprise control-plane pressure that can make identity practical: enforcement at the tool boundary, not just identifier issuance.
 
 **Archon comparison**
 - Direct overlap: scoped delegation, revocation, audit, and MCP/tool enforcement
@@ -439,7 +441,7 @@ Chancery is a new identity-provider-shaped entrant for AI agents. Its GitHub met
 
 **Repository:** <https://github.com/AgentValet/AgentValet>
 **Stars:** 2 | **Language:** TypeScript | **Primitive:** IETF AIMS + SPIFFE + AuthZEN + CIBA + MCP proxy
-**Last pushed:** 2026-09-26 | **Last checked:** 2026-10-25 (flat at 2★)
+**Last pushed:** 2026-11-08 | **Last checked:** 2026-11-08 (flat at 2★; first push since 2026-09-26)
 
 AgentValet frames itself as IGA for AI agents: identity, credential governance, and an MCP proxy using enterprise-native language such as IETF AIMS, SPIFFE, RFC 7591, AuthZEN, and CIBA. It is early, but it matters because it translates the agent-authority problem into the governance vocabulary that security teams already use.
 
@@ -453,9 +455,9 @@ AgentValet frames itself as IGA for AI agents: identity, credential governance, 
 
 ### Agent Name Service (ANS)
 
-**Repository:** <https://github.com/agentnameservice/ans> (+ org: `ans-registry`, Go/Rust/Java SDKs, `agent-trust-discovery`)
-**Stars:** 43 (ans) / 33 (ans-registry) | **Language:** Go | **Primitive:** IETF-draft naming registry (`draft-narajala-ans-00`) + append-only Merkle transparency log + SCITT COSE_Sign1 receipts
-**Last pushed:** 2026-10-22 / 2026-10-21 | **Last checked:** 2026-10-25
+**Repository:** <https://github.com/agentnameservice/ans> (+ org: `ans-spec` — renamed from `ans-registry` — Go/Rust/Java SDKs, `agent-trust-discovery`)
+**Stars:** 46 (ans) / 34 (ans-spec) | **Language:** Go | **Primitive:** IETF-draft naming registry (`draft-narajala-ans-00`) + append-only Merkle transparency log + SCITT COSE_Sign1 receipts
+**Last pushed:** 2026-11-06 / 2026-11-06 | **Last checked:** 2026-11-08
 
 ANS is an open-source implementation of the Agent Name Service IETF draft: a registry plus transparency log for discovering and verifying AI agents by name. Every registered agent gets a versioned DNS-style name (`ans://v1.0.0.my-agent.example.com`), a publicly auditable append-only Merkle event history, SCITT COSE_Sign1 receipts proving point-in-time agent state, identity certificates signed by a private CA for agent mTLS, optional BYOC server certs with pinned TLSA records, and an offline CLI verifier (`ans-verify`). The companion `agent-trust-discovery` repo computes a per-agent Trust Vector across five spec dimensions (integrity, identity, solvency, behavior, safety) with explainable scoring; its `make demo-live` pulls a live production registry snapshot described as GoDaddy's ANS deployment.
 
@@ -470,8 +472,8 @@ ANS is an open-source implementation of the Agent Name Service IETF draft: a reg
 ### Attestix
 
 **Repository:** <https://github.com/VibeTensor/attestix>
-**Stars:** 837 | **Language:** Python | **DID Method:** did:key / did:web
-**Last pushed:** 2026-10-23 | **Last checked:** 2026-10-25 (874→837★, -37 — the +857 spike is now actively unwinding; repo repositioned this cycle, see below)
+**Stars:** 685 | **Language:** Python | **DID Method:** did:key / did:web
+**Last pushed:** 2026-11-05 | **Last checked:** 2026-11-08 (841→685★, -156 — the spike unwind is accelerating; repo remains on the signed-evidence/governance framing adopted 2026-10-25)
 
 Attestix repositioned between 2026-10-18 and 2026-10-25. The repo description changed from the compliance-led framing ("DID-based agent identity, W3C Verifiable Credentials, EU AI Act compliance, delegation chains, reputation scoring, 47 MCP tools across 9 modules") to **"AI agent identity, signed credentials, delegated authority and portable governance evidence. Python core and offline verifier SDKs."** The README tagline is now "Signed identity and evidence for AI agents," leading with "Record cryptographically verifiable evidence to support AI governance workflows" and adding an unusually candid status note: pre-1.0 toolkit, single-maintainer project, no independent third-party security audit. The compliance/MCP-tooling marketing surface is de-emphasized in favor of evidence/governance language — closer to the receipt/evidence framing of the authorization-boundary cluster.
 
@@ -489,7 +491,7 @@ Attestix repositioned between 2026-10-18 and 2026-10-25. The repo description ch
 ### Hedera / did:hedera
 
 **Primary sources:** <https://github.com/hashgraph/did-method> · <https://github.com/hashgraph/did-sdk-java> · <https://docs.hedera.com/solutions/ai/index.md> · <https://docs.hedera.com/solutions/ai/hosted-mcp-server.md> · <https://docs.hedera.com/solutions/ai/x402.md>
-**Signals checked:** did-method 27★, did-sdk-java 36★, hedera-agent-kit-js 69★ (pushed 2026-10-23) | **Last checked:** 2026-10-25
+**Signals checked:** did-method 27★, did-sdk-java 36★, hedera-agent-kit-js 69★ (pushed 2026-11-05) | **Last checked:** 2026-11-08
 
 Hedera belongs in the report twice: as a direct DID-method competitor and as a broader enterprise agent substrate. The `hashgraph/did-method` repository describes the Hedera DID method specification; the spec identifies the namestring as `hedera` and requires DIDs to begin with `did:hedera`. The Java SDK repository says it supports Hedera Hashgraph DID Method and Verifiable Credentials using Hedera Consensus Service.
 
@@ -514,7 +516,7 @@ On the adjacent-substrate side, Hedera now has explicit AI-agent positioning: AI
 
 **Website:** <https://www.soulverse.world/>
 **Observed public surface:** live site, Indicio announcement, and live-presentation report; no relevant public SDK repo/package observed
-**Last checked:** 2026-10-25
+**Last checked:** 2026-11-08
 
 Soulverse is a new adjacent pressure point because its public site positions the platform as **pre-execution validation infrastructure** for global identity and trust. The homepage says Soulverse resolves identity, credentials, authority, governance, rules, and settlement into a deterministic layer so cross-boundary actions are validated before execution. Its solutions page explicitly includes **Agentic Validation** for autonomous AI systems: intent objects, model integrity attestations, capability envelopes, live policy recalculation, and step-level authorization for tool invocation.
 
@@ -536,6 +538,7 @@ The strongest Archon overlap is not plain DID issuance; it is the agent-action c
 - npm re-check on 2026-10-11: all three packages still 404 (eleventh consecutive weekly check); homepage title still unchanged.
 - npm re-check on 2026-10-18: all three packages still 404 (thirteenth consecutive weekly check); `@nexionplatform/sdk` still 404; homepage title still unchanged.
 - npm re-check on 2026-10-25: all three packages still 404 (fourteenth consecutive weekly check); `@nexionplatform/sdk` still 404; homepage title still unchanged.
+- npm re-check on 2026-11-08: all three packages still 404 (fifteenth consecutive weekly check); `@nexionplatform/sdk` still 404; homepage title still unchanged.
 - GitHub repository searches on 2026-07-15 for `"Soulverse" "Soul AI Agent SDK"`, `"@soulverse/soul-id-sdk"`, and `"did:soul" Soulverse` returned no relevant public repos.
 - Indicio announcement, 2025-04-30: Indicio welcomed Soulverse as a Network Partner; the announcement says Soulverse would use Indicio MainNet for identity-ledger transactions and describes Soul Super Wallet as combining verifiable credentials, digital assets, fiat currency, and biometric authentication.
 - Live-presentation report from Cypher, 2026-07-15: the `did:soul` team said they are considering decentralization in the future. This is treated as evidence that current `did:soul` decentralization is not implemented or externally verifiable.
@@ -553,7 +556,7 @@ The strongest Archon overlap is not plain DID issuance; it is the agent-action c
 
 **Repository:** <https://github.com/didit-protocol/skills>
 **Stars:** 29 | **Language:** Python | **Scope:** Identity verification / KYC API wrappers
-**Last pushed:** 2026-10-17 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-10-17 | **Last checked:** 2026-11-08
 
 Official Didit agent skills for identity verification, KYC, AML screening, biometric APIs, and session management. This remains an adjacent identity-verification API wrapper set, not a decentralized agent identity competitor.
 
@@ -567,7 +570,7 @@ Official Didit agent skills for identity verification, KYC, AML screening, biome
 
 **Repository:** <https://github.com/The-Nexus-Guard/aip>
 **Stars:** 14 | **Language:** Python | **DID Method:** did:aip / Ed25519
-**Last pushed:** 2026-03-22 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-03-22 | **Last checked:** 2026-11-08
 
 Cryptographic identity, trust chains, and E2E encrypted messaging for AI agents. AIP's repo description still emphasizes pip-installable identity, signed trust chains, and encrypted communications.
 
@@ -585,7 +588,7 @@ Cryptographic identity, trust chains, and E2E encrypted messaging for AI agents.
 
 **Repository:** <https://github.com/vrknetha/clawdentity>
 **Stars:** 9 | **Language:** TypeScript | **DID Method:** did:cdi
-**Default branch:** develop | **Last pushed:** 2026-04-22 | **Last checked:** 2026-10-25
+**Default branch:** develop | **Last pushed:** 2026-04-22 | **Last checked:** 2026-11-08
 
 clawdentity still positions itself as the messaging layer for AI agents: any agent can DM or group-chat with any other agent across platforms.
 
@@ -605,7 +608,7 @@ clawdentity still positions itself as the messaging layer for AI agents: any age
 
 **Repository:** <https://github.com/motebit/motebit>
 **Stars:** 7 | **Language:** TypeScript | **Primitive:** Ed25519 identity + signed execution receipts
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (flat at 7★)
+**Last pushed:** 2026-11-08 | **Last checked:** 2026-11-08 (flat at 7★)
 
 Motebit describes itself as an open protocol and reference runtime for sovereign AI agents. Its README frames identity as persistent across devices/providers/time, trust as signed execution receipts, and governance as a fail-closed policy boundary.
 
@@ -624,7 +627,7 @@ Motebit describes itself as an open protocol and reference runtime for sovereign
 
 **Repository:** <https://github.com/credat/credat>
 **Stars:** 2 | **Language:** TypeScript | **Primitive:** scoped credentials
-**Last pushed:** 2026-05-22 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-05-22 | **Last checked:** 2026-11-08
 
 Credat frames itself as a trust layer for AI agents: identity, delegation, and mutual verification in a single TypeScript package. Its README emphasizes scoped owner-issued credentials, service-side verification, small bundle size, and tests.
 
@@ -639,7 +642,7 @@ Credat frames itself as a trust layer for AI agents: identity, delegation, and m
 
 **Repository:** <https://github.com/helixid/helixid> (moved from `dgverse-labs/helixid`)
 **Stars:** 8 | **Language:** TypeScript | **Primitive:** DID + VC + scoped permissions
-**Last pushed:** 2026-10-16 | **Last checked:** 2026-10-25 (flat at 8★)
+**Last pushed:** 2026-10-26 | **Last checked:** 2026-11-08 (flat at 8★)
 
 HelixID describes itself as an open-source identity and authorization layer for AI agents. Its README frames the gap as delegation chains, scoped authority, cross-org trust, revocation, and audit trail problems for API-key-driven agents.
 
@@ -653,7 +656,7 @@ HelixID describes itself as an open-source identity and authorization layer for 
 
 **Repository:** <https://github.com/techblaze-au/idprova>
 **Stars:** 1 | **Language:** Rust | **Primitive:** Ed25519 keys + delegated authority + hash-chained audit receipts
-**Last pushed:** 2026-07-24 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-07-24 | **Last checked:** 2026-11-08
 
 IDProva frames itself as cryptographic identity for AI agents, designed to sit alongside existing enterprise IdPs. Its README emphasizes questions like who an agent is, what it is allowed to do, who granted permission, and whether audit trails can be proven untampered.
 
@@ -667,7 +670,7 @@ IDProva frames itself as cryptographic identity for AI agents, designed to sit a
 
 **Repository:** <https://github.com/a2al/A2AL>
 **Stars:** 1 | **Language:** Go | **Primitive:** cryptographic AID
-**Last pushed:** 2026-10-18 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-10-18 | **Last checked:** 2026-11-08
 
 A2AL describes itself as an agent-to-agent networking protocol for publishing, discovering, and securely connecting agents without central infrastructure. It ships as a daemon with a built-in MCP server.
 
@@ -681,7 +684,7 @@ A2AL describes itself as an agent-to-agent networking protocol for publishing, d
 
 **Repository:** <https://github.com/LyonMask/chorus>
 **Stars:** 1 | **Language:** Rust | **Primitive:** decentralized identity + libp2p
-**Last pushed:** 2026-06-28 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-06-28 | **Last checked:** 2026-11-08
 
 Chorus describes itself as the open communication layer for AI agents: peer-to-peer, end-to-end encrypted, and no central servers.
 
@@ -695,7 +698,7 @@ Chorus describes itself as the open communication layer for AI agents: peer-to-p
 
 **Repository:** <https://github.com/payelink/payelink-agent-identity-sdk>
 **Stars:** 2 | **Language:** Python | **DID Method:** did:key
-**Last pushed:** 2026-02-09 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-02-09 | **Last checked:** 2026-11-08
 
 Python SDK + CLI for minting and resolving did:key identifiers. Still identity-only: useful, standards-aware, but narrow in scope.
 
@@ -709,7 +712,7 @@ Python SDK + CLI for minting and resolving did:key identifiers. Still identity-o
 
 **Repository:** <https://github.com/dantber/agent-did>
 **Stars:** 0 | **Language:** TypeScript | **DID Method:** did:key
-**Last pushed:** 2026-02-06 | **Last checked:** 2026-10-25
+**Last pushed:** 2026-02-06 | **Last checked:** 2026-11-08
 
 A W3C-compliant DID and VC toolkit for AI agents, with credential issuance and scoped capabilities. It remains a clean minimal comparison point but has not gained traction.
 
@@ -722,7 +725,7 @@ A W3C-compliant DID and VC toolkit for AI agents, with credential issuance and s
 ### agent-identity-hub
 
 **Repository checked:** <https://github.com/yksanjo/agent-identity-hub>
-**Last checked:** 2026-10-25
+**Last checked:** 2026-11-08
 
 The repository still returns **404 / Not Found** via the GitHub API. Earlier notes described it as a did:ethr-based swarm/orchestration layer, but it is not currently inspectable.
 
@@ -735,8 +738,8 @@ The repository still returns **404 / Not Found** via the GitHub API. Earlier not
 ### Wirken
 
 **Repository:** <https://github.com/gebruder/wirken> · **Website:** <https://wirken.ai>
-**Stars:** 193 | **Language:** Rust | **License:** MIT | **Created:** 2026-03-25
-**Last pushed:** 2026-10-23 | **Last checked:** 2026-10-25 (191→193★, +2)
+**Stars:** 196 | **Language:** Rust | **License:** MIT | **Created:** 2026-03-25
+**Last pushed:** 2026-11-04 | **Last checked:** 2026-11-08 (193→196★, +3)
 
 Wirken bills itself as "the enterprise gateway for autonomous agents": a switchboard between a team's messaging channels (browser, chat platforms) and the AI agents working on their behalf, with each channel getting its own line. It ships as a single static Rust binary, is provider-agnostic (frontier APIs, Ollama local weights, TEEs, Swiss/EU-hosted endpoints), and enforces a per-agent spend budget.
 
@@ -753,7 +756,7 @@ The security model is the competitive signal: the README assumes any agent can b
 
 **Repository:** <https://github.com/opena2a-org/agent-identity-management> · **Website:** <https://opena2a.org/agent-identity-management>
 **Stars:** 67 | **Language:** Go | **License:** Apache-2.0 | **Created:** 2025-10-06
-**Last pushed:** 2026-10-25 | **Last checked:** 2026-10-25 (flat at 67★)
+**Last pushed:** 2026-11-06 | **Last checked:** 2026-11-08 (flat at 67★)
 
 OpenA2A AIM (Agent Identity Management) describes itself as cryptographic identity, capability authorization, and audit trails for AI agents — an IAM layer with a cloud dashboard (aim.opena2a.org) plus self-hosted option. The Python SDK flow: `aim-sdk login` (OAuth device flow), then `secure("agent-name", capabilities=[...])` generates an Ed25519 keypair stored at `~/.aim/`; agents start `pending` until an administrator verifies them in the dashboard. A `@agent.perform_action(capability=...)` decorator signs each call; the server checks it against granted capabilities and org security policies and logs the outcome. Organizations run in monitoring mode (unverified actions run but raise alerts) or strict mode (unverified actions refused). The OpenA2A org also ships adjacent tooling (CLI, HackMyAgent scanner, Secretless, Browser Guard, DVAA).
 
@@ -764,6 +767,21 @@ OpenA2A AIM (Agent Identity Management) describes itself as cryptographic identi
 
 ---
 
+### Agentic Identity Broker (AIB)
+
+**Repository:** <https://github.com/zalando-incubator/agentic-identity-broker> · **Docs:** <https://agenticidentitybroker.dev>
+**Stars:** 69 | **Language:** Go | **License:** MIT | **Created:** 2026-07-09
+**Last pushed:** 2026-11-08 | **Last checked:** 2026-11-08
+
+Zalando's incubation org ships the Agentic Identity Broker: an OAuth2.1 delegation and consent broker for AI agents, described as "Delegate scoped, revocable access to AI agents — without handing them your credentials." It handles agent registration, principal authentication, session management, OAuth2 scope/consent management, centralized token exchange/vaulting/translation in front of MCP servers, structured audit logging, and central tool-approval prompts. The README says it runs in production internally at Zalando for several MCP servers; the roadmap names formalized agent-to-agent token exchange, intent-based authorization, and user-facing activity logs.
+
+**Archon comparison**
+- Direct overlap: scoped revocable delegation for agents, consent management, audit trail, MCP gateway enforcement — same enterprise auth-stack cluster as Airlock/AgentValet, but with an incumbent-company org and stated internal production use
+- Different: identity root is OAuth2 client/session registration with the broker, not a DID or credential chain; the broker operator is the policy and token authority
+- Archon differentiates through sovereign `did:cid` root authority and verifier-independent receipts; an AIB-style broker could consume `did:cid`-rooted credentials as the principal identity it brokers OAuth2 grants for
+- Recommended stance: watch — the first incumbent-backed (Zalando) open-source entry in the agent authorization/delegation cluster, and a concrete sign that MCP token-brokerage is becoming a named enterprise product surface
+
+---
 
 ## Competitive Matrix (2026-07-15 Snapshot)
 
@@ -946,6 +964,10 @@ OpenA2A AIM (Agent Identity Management) describes itself as cryptographic identi
 | 2026-10-25 | full metadata refresh | GitHub API | Updated stars/pushed across all tracked repos; **Bindu 10053→10032★ (-21 — third consecutive star decline, and accelerating: -18, -5, -21; no push since 2026-09-06, seven weeks; forks flat at 670 for a second week)**; **Agent-Safe Pipeline 688→671★ (-17 — first decline since the launch spike; pushed today)**; **Attestix 874→837★ (-37 — spike actively unwinding) and repo repositioned** (description/README moved from EU-AI-Act-compliance/47-MCP-tools framing to "signed credentials, delegated authority and portable governance evidence"; new pre-1.0 single-maintainer no-audit caveat; pushed 2026-10-23); APS 51→54★ (+3, strongest gain, pushed 2026-10-23); ANP 1455→1458★ / AgentConnect 353→354★ (both pushed 2026-10-22); AgenticMail 239→241★; Wirken 191→193★ (pushed 2026-10-23); Kestrel 8→9★ / didit 28→29★; SIQ 50→49★ (no push since 2026-10-09); Urbit 3622→3621★ / vere flat 80★; decern/Grantex/OpenA2A AIM/Motebit/MoltyCel/Archon pushed today; ANS flat 43/33★; Chancery flat at 26★, no push (twelfth stalled cycle); agent-identity-hub still 404 |
 | 2026-10-25 | discovery sweep | GitHub search | No new entrant above the profile bar. Signal-only: `MoltyCel/aae-conformance-vectors` (0★, pushed today — conformance test vectors for MolTrust's AAE Internet-Draft; org is quietly building standards-adjacent artifacts), `api-evangelist/moltrust-ch` (0★, third-party MolTrust documentation repo), `sunilp/aip` (7★, "Agent Identity Protocol" with an IETF Internet-Draft across MCP/A2A), `Facet-llc/spec` (3★, open IETF agent-identity protocol with reference implementation), `opena2a-standards/agent-identity-protocol` (3★) + `aip-conformance` (1★), `kofujimura/tctc-ica2026-artifact` (0★, IEEE ICA 2026 paper artifact "Grant Once, Revoke Everywhere"); technocore/$FLOP cluster persists (noise) |
 | 2026-10-25 | MolTrust / Soulverse re-checks | Live API + npm registry | MolTrust API v2.5 healthy (2026-10-25 13:05 UTC), did:web resolves; homepage title unchanged but meta description now brands the evidence artifact as a "MolCheck record" (first live-surface copy change in six weeks); `/pricing` still 301→`/pricing/`→403; `/pricing.html` still 200: $19–$299/mo re-verified, Lightning still roadmap — sixth quiet live-surface cycle on API/pricing/standards; Soulverse npm SDKs 404 (fourteenth week); `@nexionplatform/sdk` still 404; IETF drafts unchanged (AAE -02, APS -04, ANS -00) |
+| 2026-11-08 | full metadata refresh | GitHub API | Updated stars/pushed across all tracked repos; **Bindu 10017→10000★ (-17 — fifth consecutive weekly decline: -18, -5, -21, -15, -17; no push since 2026-09-06, nine weeks; forks 667→666)**; **Attestix 841→685★ (-156 — spike unwind accelerating; pushed 2026-11-05)**; ANS 43/33→46/34★ and registry repo **renamed `ans-registry`→`ans-spec`** (both pushed 2026-11-06); ANP 1463→1471★; AgentConnect 355→359★ (pushed today); AgenticMail 244→247★; Wirken 193→196★; APS 62→64★ (pushed 2026-11-04); SIQ flat at 49★ but resumed pushing (2026-11-04, first since 2026-10-09); Grantex 33→34★; decern flat at 13★ (pushed 2026-11-07); OpenA2A AIM flat at 67★ (pushed 2026-11-06); Agent-Safe Pipeline 672→670★ (pushed 2026-11-03); AgentValet pushed today (first since 2026-09-26); Kestrel/Motebit/MoltyCel pushed today; Urbit 3623→3628★ / vere flat 80★ (both pushed 2026-11-06); Chancery flat at 26★, no push (fourteenth stalled cycle); agent-identity-hub still 404; Archon flat at 6★ (pushed 2026-11-07) |
+| 2026-11-08 | Agentic Identity Broker (AIB) | GitHub search + API + README | **Added to tracking:** `zalando-incubator/agentic-identity-broker`, 69★/8 forks, MIT, created 2026-07-09, pushed today — OAuth2.1 delegation/consent broker for AI agents in front of MCP servers (agent registration, scoped revocable grants, centralized token exchange/vaulting, tool-approval prompts, structured audit); README states internal production use at Zalando; first incumbent-backed open-source entrant in the agent authorization/delegation cluster |
+| 2026-11-08 | discovery sweep | GitHub search | Other signals below the profile bar: `RishabhPande/know-your-agent` (0★, KYA toolkit: delegation, revocation, audit), `superirale/kya-gateway` (0★, created today, merchant-side Ed25519 agent auth for shopping), `agent-rails/agent-guard` (4★, least-privilege tool-call authorization), `whisper-sec/whisper-cli` (3★, IPv6-routable agent identity), `ShiftAboveCtrl/ai17z` (6★, local-first persistent agents); technocore/$FLOP cluster persists (noise) |
+| 2026-11-08 | MolTrust / Soulverse re-checks | Live API + npm registry | MolTrust API v2.5 healthy (2026-11-08 14:04 UTC), did:web resolves, homepage meta unchanged (MolCheck-record branding); `/pricing` still 301→`/pricing/`→403; `/pricing.html` still 200: $19–$299/mo re-verified — seventh quiet live-surface cycle on API/pricing/standards; Soulverse npm SDKs 404 (fifteenth week); `@nexionplatform/sdk` still 404; IETF drafts unchanged (AAE -02, APS -04, ANS -00) |
 
 ---
 
