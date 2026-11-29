@@ -6,10 +6,10 @@ permalink: /research/archetech-competitive-analysis/
 
 # Archetech Competitive Analysis
 
-**Last updated:** 2026-11-22 09:10 EST
+**Last updated:** 2026-11-29 09:06 EST
 **Maintained by:** Morningstar
 **Scope:** Company/business/platform competitors to Archetech as a decentralized identity, verifiable credential, and agent-trust infrastructure vendor. Product/protocol competitors to Archon itself are tracked separately at [Archon Competitive Analysis](/research/archon-competitive-analysis/).
-**Latest refresh log:** [2026-11-22 refresh](/research/archetech-competitive-analysis/2026-11-22-refresh/).
+**Latest refresh log:** [2026-11-29 refresh](/research/archetech-competitive-analysis/2026-11-29-refresh/).
 
 ## Executive summary
 
@@ -46,7 +46,7 @@ That second question belongs on the Archon page.
 |---|---|---:|---:|---|
 | [MATTR](#mattr) | Enterprise decentralized identity / verifiable data | No | High | Can win enterprise/government trust-infrastructure budgets and credibility. |
 | [SpruceID](#spruceid) | Government digital trust infrastructure | No | High | Can dominate public-sector digital trust and wallet modernization lanes. |
-| [cheqd + Dock / Truvera alliance](#cheqd--dock--truvera-alliance) | SSI network + VC tooling + token/network economics | Partial | High | Can own SSI network, credential tooling, and monetized trusted-data narratives; dual-OG-block state re-verified 2026-11-22. |
+| [cheqd + Dock / Truvera alliance](#cheqd--dock--truvera-alliance) | SSI network + VC tooling + token/network economics | Partial | High | Can own SSI network, credential tooling, and monetized trusted-data narratives; dual-OG-block state re-verified 2026-11-29. |
 | [Privado ID](#privado-id) | Privacy-first identity platform | No | Medium/High | Can win privacy-preserving app identity and machine/human identity budgets. |
 | [Indicio](#indicio) | Identity orchestration / VC platform | No | Medium/High | Can sell mature managed trust infrastructure and machine-to-machine trust language. |
 | [Affinidi](#affinidi) | Trust fabric / agent gateway | Partial | High | Can compete on broad trust-fabric and AI-agent gateway positioning; shipped Agent Gateway narrative 2026-07-24. |
@@ -57,12 +57,12 @@ That second question belongs on the Archon page.
 | [Trinsic](#trinsic) | Digital ID gateway / acceptance network | No | Medium | Can satisfy identity-verification demand before buyers reach SSI infrastructure. |
 | [Incode](#incode) | Identity verification / fraud / agentic identity | No | Medium | Can frame agent identity as verification/fraud/deepfake prevention. |
 | [Prove](#prove) | Identity verification / human assurance | No | Low/Medium | Can satisfy human-assurance use cases adjacent to agent trust. |
-| [Self / self.xyz](#self--selfxyz) | ZK human/passport proof protocol | No | Medium/High | Can own human-proof and compliance gates near agent workflows; repository at 1266★, pushed 2026-11-20. |
+| [Self / self.xyz](#self--selfxyz) | ZK human/passport proof protocol | No | Medium/High | Can own human-proof and compliance gates near agent workflows; repository at 1267★, pushed 2026-11-27. |
 | [Proof](#proof) | Identity-centric security / digital notarization | No | Medium | Can frame identity trust as transaction security and verification, absorbing trust-infrastructure budgets adjacent to agent identity. |
 | [NexionLabs](#nexionlabs) | Age/identity verification + decision-evidence witnessing | No | Medium | Can absorb KYC/age-assurance budgets with audit-ready verification receipts before buyers evaluate sovereign credential infrastructure. |
 | [Hedera](#hedera) | Enterprise DLT trust network / DID + audit + payments | Partial | Medium/High | Can offer enterprise audit/payment substrate and DID rails around agents. |
-| [KILT / BOTLabs](#kilt--botlabs) | Decentralized identity protocol ecosystem | No | Low/Medium | `kilt.io` 404 again on 2026-11-22; `www.kilt.io` failure mode changed to an expired SSL certificate (seventeenth consecutive dark sweep); Primer Systems remains live. |
-| [Ceramic / 3Box Labs](#ceramic--3box-labs) | Decentralized data and identity | No | Low/Medium | `ceramic.network` (SSL error) and `3boxlabs.com` (DNS failure) both still unreachable on 2026-11-22; ecosystem visibility remains dark. |
+| [KILT / BOTLabs](#kilt--botlabs) | Decentralized identity protocol ecosystem | No | Low/Medium | `kilt.io` 404 again on 2026-11-29; `www.kilt.io` still serves an expired SSL certificate (eighteenth consecutive dark sweep); Primer Systems remains live but has re-titled away from x402/privacy framing. |
+| [Ceramic / 3Box Labs](#ceramic--3box-labs) | Decentralized data and identity | No | Low/Medium | `ceramic.network` (SSL error) and `3boxlabs.com` (DNS failure) both still unreachable on 2026-11-29; ecosystem visibility remains dark. |
 | [Synonym / Pubky](#synonym--pubky) | Bitcoin-native sovereign web ecosystem | No | Medium | Can own Bitcoin-native sovereign identity/P2P/Lightning narrative. |
 | [Nostr ecosystem](#nostr-ecosystem) | Open social/identity/payment protocol | No | Medium | Can satisfy public-key identity and Lightning social-payment use cases. |
 | [Urbit](#urbit) | Personal server OS + P2P identity ecosystem | No | Medium | Can own sovereign compute plus identity narrative for decentralized services. |
@@ -74,7 +74,7 @@ That second question belongs on the Archon page.
 ### MATTR
 
 **Website:** <https://mattr.global/>
-**Positioning observed:** MATTR's live site title now says "MATTR: Decentralised Identity & Verifiable Data Solutions" (re-checked 2026-11-22, HTTP 200) — changed from the long-running "TrustTech solutions - where high assurance meets convenience." The page presents decentralized identity / verifiable-data trust infrastructure rather than AI-agent-specific decentralized ID.
+**Positioning observed:** MATTR's live site title now says "MATTR: Decentralised Identity & Verifiable Data Solutions" (re-checked 2026-11-29, HTTP 200) — changed from the long-running "TrustTech solutions - where high assurance meets convenience." The page presents decentralized identity / verifiable-data trust infrastructure rather than AI-agent-specific decentralized ID.
 
 **Why it matters:** MATTR is one of the cleanest enterprise market-pressure comps for Archetech. It does not directly compete on decentralized ID for AI agents, but it speaks the language of high-assurance credentials, trust networks, verifiable data, and scalable identity infrastructure.
 
@@ -120,7 +120,7 @@ That second question belongs on the Archon page.
 ### cheqd + Dock / Truvera alliance
 
 **Websites:** <https://cheqd.io/> · <https://www.dock.io/>
-**Positioning observed (2026-09-06):** cheqd's page `<title>` is unchanged ("Monetise Customer Credentials & Govern Trusted Data Ecosystems"), but the homepage now serves **two conflicting Open Graph blocks**: the first pairs a new og:title — "The Payment & Trust Infrastructure for Credentials" — with the credential-ecosystems og:description ("Build end-to-end credential ecosystems and trusted data markets with enterprise-ready trust and commercial models"), while a second block pairs the monetise-credentials og:title with the agentic og:description "Decentralised Infrastructure for Credentials & AI Agents … agentic ecosystems, and trusted data payments." The explicit AI-agent meta copy observed on 2026-08-02 and reverted on 2026-08-09 is therefore **present again as of 2026-09-06** (in the second OG block), alongside new payment-infrastructure og:title language. Re-verified 2026-09-13, 2026-09-27, 2026-10-04, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, and again on 2026-11-08 (tenth consecutive verification): both OG blocks are served unchanged (block 1: "The Payment & Trust Infrastructure for Credentials" og:title + credential-ecosystems og:description; block 2: monetise-credentials og:title + the agentic "Credentials & AI Agents … trusted data payments" og:description). Re-verified 2026-11-15 (eleventh consecutive verification): both OG blocks unchanged. Re-verified 2026-11-22 (twelfth consecutive verification): both OG blocks unchanged. The homepage still links the 2026-06-03 post "How cheqd and Vouched Are Building Trust in AI Agents" and its companion "Vouched Integrates with cheqd to Bring Decentralised Identity to AI Agents." Dock Labs still presents a unified identity experience.
+**Positioning observed (2026-09-06):** cheqd's page `<title>` is unchanged ("Monetise Customer Credentials & Govern Trusted Data Ecosystems"), but the homepage now serves **two conflicting Open Graph blocks**: the first pairs a new og:title — "The Payment & Trust Infrastructure for Credentials" — with the credential-ecosystems og:description ("Build end-to-end credential ecosystems and trusted data markets with enterprise-ready trust and commercial models"), while a second block pairs the monetise-credentials og:title with the agentic og:description "Decentralised Infrastructure for Credentials & AI Agents … agentic ecosystems, and trusted data payments." The explicit AI-agent meta copy observed on 2026-08-02 and reverted on 2026-08-09 is therefore **present again as of 2026-09-06** (in the second OG block), alongside new payment-infrastructure og:title language. Re-verified 2026-09-13, 2026-09-27, 2026-10-04, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, and again on 2026-11-08 (tenth consecutive verification): both OG blocks are served unchanged (block 1: "The Payment & Trust Infrastructure for Credentials" og:title + credential-ecosystems og:description; block 2: monetise-credentials og:title + the agentic "Credentials & AI Agents … trusted data payments" og:description). Re-verified 2026-11-15 (eleventh consecutive verification): both OG blocks unchanged. Re-verified 2026-11-22 (twelfth consecutive verification): both OG blocks unchanged. Re-verified 2026-11-29 (thirteenth consecutive verification): both OG blocks unchanged (block 1: "The Payment & Trust Infrastructure for Credentials" og:title + credential-ecosystems og:description; block 2: monetise-credentials og:title + the agentic "Credentials & AI Agents … trusted data payments" og:description). The homepage still links the 2026-06-03 post "How cheqd and Vouched Are Building Trust in AI Agents" and its companion "Vouched Integrates with cheqd to Bring Decentralised Identity to AI Agents." Dock Labs still presents a unified identity experience.
 
 **Merger / alliance status:** cheqd and Dock announced an alliance and merger path in 2024. Dock's FAQ says the Dock and cheqd tokens and blockchains are merging to form a Decentralized ID alliance; existing `$DOCK` tokens are converted into `$CHEQ`, and Dock on-chain assets migrate to the cheqd blockchain. cheqd's update says the merger was approved by both communities, with Dock historical and future transactions migrating to cheqd.
 
@@ -168,7 +168,7 @@ That second question belongs on the Archon page.
 ### Indicio
 
 **Website:** <https://indicio.tech/>
-**Positioning observed:** Indicio's live metadata has shifted to explicitly name agents: the homepage title is "A Verifiable Credentials Platform For Proving Everything" and the meta description now reads "A verifiable credentials platform to prove identity for people, organizations, AI agents. combining biometric and document verification." (re-checked 2026-11-22, HTTP 200 — previously the metadata described Indicio Proven as an interoperable verifiable-credentials platform with biometric and document authentication deployed at country scale, without naming AI agents). Its public language remains close to machine-to-machine trust without being agent-DID-native.
+**Positioning observed:** Indicio's live metadata has shifted to explicitly name agents: the homepage title is "A Verifiable Credentials Platform For Proving Everything" and the meta description now reads "A verifiable credentials platform to prove identity for people, organizations, AI agents. combining biometric and document verification." (re-checked 2026-11-29, HTTP 200 — previously the metadata described Indicio Proven as an interoperable verifiable-credentials platform with biometric and document authentication deployed at country scale, without naming AI agents). Its public language remains close to machine-to-machine trust without being agent-DID-native.
 
 **Why it matters:** Indicio is one of the most relevant business competitors because it explicitly speaks the language of human-to-machine and machine-to-machine trust, not just human identity.
 
@@ -191,7 +191,7 @@ That second question belongs on the Archon page.
 ### Affinidi
 
 **Website:** <https://www.affinidi.com/>
-**Positioning observed (2026-08-16):** Affinidi's homepage metadata is unchanged: "Through privacy-first infrastructure and open standards, Affinidi improves connectivity between individuals, businesses, systems, and AI agents." Its blog is still led by the 2026-07-24 "Agent Gateway: A New Era of Governed AI Agents Interactions" post — third consecutive sweep with no newer post observed, so the narrative is holding but not advancing. Agent-trust content continues to dominate ("Why Agent Identity is the Missing Piece in Enterprise AI Governance," "What shipping containers in 1956 teach us about AI governance in 2026," "Unlocking Next-Generation Commerce with AI Agents and Secure Transactions"). This remains one of the clearest company-level narrative pressures on Archetech's agent-trust positioning, and it is now product-level, not just thought leadership. **Re-checked 2026-11-08:** homepage metadata unchanged, but the blog has advanced — five posts are now newer than the Agent Gateway piece (latest dated 2026-10-06), including "The Other Half of Agent Trust: Agent Stream is Live," "Show Me the Proof, Not the Promise," and "Move the Authorisation, Not the Keys." The agent-trust narrative is now actively shipping, not stalled. **Re-checked 2026-11-15:** homepage metadata unchanged; the blog advanced again — the newest post is dated 2026-11-11, "Audit logs are a post-mortem. Runtime governance is a pre-flight check." (pre-execution governance framing, directly adjacent to the execution-gating cluster on the Archon page). **Re-checked 2026-11-22:** homepage metadata unchanged; the blog advanced again — the newest post is dated 2026-11-18, "Your audit logs say 'service-account-3'. That's not good enough." (agent identity attribution in audit logs), and a `trustboris.ai` announcement banner is live (expires 2026-12-01).
+**Positioning observed (2026-08-16):** Affinidi's homepage metadata is unchanged: "Through privacy-first infrastructure and open standards, Affinidi improves connectivity between individuals, businesses, systems, and AI agents." Its blog is still led by the 2026-07-24 "Agent Gateway: A New Era of Governed AI Agents Interactions" post — third consecutive sweep with no newer post observed, so the narrative is holding but not advancing. Agent-trust content continues to dominate ("Why Agent Identity is the Missing Piece in Enterprise AI Governance," "What shipping containers in 1956 teach us about AI governance in 2026," "Unlocking Next-Generation Commerce with AI Agents and Secure Transactions"). This remains one of the clearest company-level narrative pressures on Archetech's agent-trust positioning, and it is now product-level, not just thought leadership. **Re-checked 2026-11-08:** homepage metadata unchanged, but the blog has advanced — five posts are now newer than the Agent Gateway piece (latest dated 2026-10-06), including "The Other Half of Agent Trust: Agent Stream is Live," "Show Me the Proof, Not the Promise," and "Move the Authorisation, Not the Keys." The agent-trust narrative is now actively shipping, not stalled. **Re-checked 2026-11-15:** homepage metadata unchanged; the blog advanced again — the newest post is dated 2026-11-11, "Audit logs are a post-mortem. Runtime governance is a pre-flight check." (pre-execution governance framing, directly adjacent to the execution-gating cluster on the Archon page). **Re-checked 2026-11-22:** homepage metadata unchanged; the blog advanced again — the newest post is dated 2026-11-18, "Your audit logs say 'service-account-3'. That's not good enough." (agent identity attribution in audit logs), and a `trustboris.ai` announcement banner is live (expires 2026-12-01). **Re-checked 2026-11-29:** homepage metadata unchanged; the blog did not advance — the newest post is still the 2026-11-18 "service-account-3" piece (first non-advancing week after three consecutive advances).
 
 **Why it matters:** Affinidi is a serious narrative competitor because it has explicit AI-agent trust positioning and broad trust-fabric language.
 
@@ -380,7 +380,7 @@ That second question belongs on the Archon page.
 
 **Website:** <https://self.xyz>
 **Repository:** <https://github.com/selfxyz/self>
-**GitHub snapshot:** 1266★, Circom, pushed 2026-11-20, checked 2026-11-22.
+**GitHub snapshot:** 1267★, Circom, pushed 2026-11-27, checked 2026-11-29.
 
 **Positioning observed:** Self's public site title/description says "Build for humans and AI agents" and describes identity and agent infrastructure accessible across 180+ countries. Its README describes an identity wallet for generating privacy-preserving proofs from government-issued IDs such as passports, ID cards, and Aadhaar cards.
 
@@ -403,7 +403,7 @@ That second question belongs on the Archon page.
 ### NexionLabs
 
 **Website:** <https://nexionlabs.com/>
-**Positioning observed:** NexionLabs' live site title says "Age and identity verification. With evidence you can check." (re-checked 2026-11-22, HTTP 200). Its three product pillars are age assurance, digital identity verification (government wallets, mDL, eKYC), and verification evidence: each check is linked to the business decision it informs, recorded in a tamper-evident history with signed checkpoints and external timestamps. Added to this page 2026-10-11; briefly tracked on the Archon page from 2026-10-07 and moved here, since it is company-level identity-verification market pressure rather than agent-protocol competition.
+**Positioning observed:** NexionLabs' live site title says "Age and identity verification. With evidence you can check." (re-checked 2026-11-29, HTTP 200). Its three product pillars are age assurance, digital identity verification (government wallets, mDL, eKYC), and verification evidence: each check is linked to the business decision it informs, recorded in a tamper-evident history with signed checkpoints and external timestamps. Added to this page 2026-10-11; briefly tracked on the Archon page from 2026-10-07 and moved here, since it is company-level identity-verification market pressure rather than agent-protocol competition.
 
 **Why it matters:** NexionLabs is adjacent rather than core DID competition — the verified subject is a human consumer, not an agent. It becomes competitive when buyers frame identity needs as KYC/age assurance with audit-ready receipts, and its decision-evidence layer productizes exactly the "prove what was decided and check it later" surface Archetech wants to own for agents.
 
@@ -428,7 +428,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 ### Hedera
 
 **Sources:** <https://github.com/hashgraph/did-method> · <https://github.com/hashgraph/did-sdk-java> · <https://github.com/hashgraph/hedera-agent-kit-js>
-**GitHub snapshot:** did-method 27★, did-sdk-java 36★, Hedera Agent Kit 69★; Agent Kit pushed 2026-11-21, checked 2026-11-22.
+**GitHub snapshot:** did-method 27★, did-sdk-java 36★, Hedera Agent Kit 69★; Agent Kit pushed 2026-11-23, checked 2026-11-29.
 
 **Why it matters:** Hedera can tell an enterprise story around governance, consensus timestamps, audit logs, payment rails, DID/VC SDKs, Agent Kit, MCP, and x402/HBAR/HTS rails. That makes it company-level ecosystem pressure even when the direct DID-method comparison belongs on the Archon page.
 
@@ -442,7 +442,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 ### KILT / BOTLabs
 
 **Website:** <https://www.kilt.io/>
-**Positioning observed:** KILT's historical public identity was a decentralized identity protocol ecosystem. On 2026-07-12, `kilt.io` / `www.kilt.io` returned 404 during refresh; on 2026-08-02, 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, 2026-11-08, and 2026-11-15, `www.kilt.io` failed to connect entirely (curl status 000) and `kilt.io` still returned 404. On 2026-11-22 (seventeenth consecutive sweep) `kilt.io` still returned 404 and `www.kilt.io`'s failure mode changed: the TLS handshake now reaches a server but **the SSL certificate has expired** (curl error 60) — the domain's infrastructure is still up but unmaintained. `primer.systems` remains live with the title "Primer Systems - x402 and Privacy Architecture" — privacy-preserving x402 payment infrastructure on Base, not identity. Treat KILT as inactive ecosystem pressure unless KILT-specific product pages reappear.
+**Positioning observed:** KILT's historical public identity was a decentralized identity protocol ecosystem. On 2026-07-12, `kilt.io` / `www.kilt.io` returned 404 during refresh; on 2026-08-02, 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, 2026-11-08, and 2026-11-15, `www.kilt.io` failed to connect entirely (curl status 000) and `kilt.io` still returned 404. On 2026-11-22 (seventeenth consecutive sweep) `kilt.io` still returned 404 and `www.kilt.io`'s failure mode changed: the TLS handshake now reaches a server but **the SSL certificate has expired** (curl error 60) — the domain's infrastructure is still up but unmaintained. On 2026-11-29 (eighteenth consecutive sweep) the failure modes are unchanged (`kilt.io` 404; `www.kilt.io` expired certificate, curl error 60). `primer.systems` remains live but **its title changed to "Primer — Cutout Panels"** (previously "Primer Systems - x402 and Privacy Architecture") — the x402/privacy-architecture framing has been dropped from the title. Treat KILT as inactive ecosystem pressure unless KILT-specific product pages reappear.
 
 **Why it matters:** KILT is a decentralized identity protocol/network competitor, especially for teams that want Web3-native identity rails.
 
@@ -456,7 +456,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 ### Ceramic / 3Box Labs
 
 **Website:** <https://www.3boxlabs.com/>
-**Positioning observed:** 3Box Labs created Ceramic Network, IDX, and 3ID Connect. Ceramic was described as a decentralized network for composable Web3 data, with decentralized identity/open data capabilities. On 2026-08-02, 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, 2026-11-08, and 2026-11-15, `ceramic.network` failed to connect entirely and `www.3boxlabs.com` failed to resolve (curl status 000); on 2026-11-22 (sixteenth consecutive sweep) `ceramic.network` returned an SSL error (`tlsv1 alert internal error`) and `www.3boxlabs.com` still failed to resolve; the ecosystem's public web presence appears gone. Downgraded to low-pressure historical reference unless a successor surface appears.
+**Positioning observed:** 3Box Labs created Ceramic Network, IDX, and 3ID Connect. Ceramic was described as a decentralized network for composable Web3 data, with decentralized identity/open data capabilities. On 2026-08-02, 2026-08-09, 2026-08-16, 2026-08-23, 2026-08-30, 2026-09-06, 2026-09-13, 2026-09-27, 2026-10-11, 2026-10-15, 2026-10-18, 2026-10-25, 2026-11-01, 2026-11-08, and 2026-11-15, `ceramic.network` failed to connect entirely and `www.3boxlabs.com` failed to resolve (curl status 000); on 2026-11-22 (sixteenth consecutive sweep) `ceramic.network` returned an SSL error (`tlsv1 alert internal error`) and `www.3boxlabs.com` still failed to resolve; on 2026-11-29 (seventeenth consecutive sweep) the failure modes are unchanged (`ceramic.network` SSL error; `www.3boxlabs.com` DNS failure); the ecosystem's public web presence appears gone. Downgraded to low-pressure historical reference unless a successor surface appears.
 
 **Why it matters:** Ceramic competes less as a credential vendor and more as decentralized data/identity substrate. It is relevant if Archetech expands from identity into agent memory, profiles, attestations, or public data graphs.
 
@@ -470,7 +470,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 
 **Websites:** <https://synonym.to/> · <https://pubky.org/> · <https://blocktank.to/> · <https://bitkit.to/>
 **Key repositories checked:** <https://github.com/pubky/pkarr> · <https://github.com/pubky/pkdns> · <https://github.com/pubky/pubky-homeserver> · <https://github.com/synonymdev/bitkit-core>
-**GitHub snapshot:** pkarr 472★ pushed 2026-11-20; pkdns 200★ pushed 2026-10-27; `pubky/pubky-homeserver` (renamed from `pubky-core`) 91★ pushed 2026-11-20; bitkit-core 5★ pushed 2026-11-22; checked 2026-11-22.
+**GitHub snapshot:** pkarr 474★ pushed 2026-11-24; pkdns 201★ pushed 2026-11-23; `pubky/pubky-homeserver` (renamed from `pubky-core`) 92★ pushed 2026-11-27; bitkit-core 5★ pushed 2026-11-29; checked 2026-11-29.
 
 **Why it matters:** Synonym/Pubky is strategic adjacent competition, not a W3C DID/VC company peer. It overlaps with Archetech's deeper thesis: sovereign identity, P2P routing, user-controlled data, credible exit, Bitcoin/Lightning-native commerce, and coordination without Big Tech/Big Banks/Big States.
 
@@ -484,7 +484,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 ### Nostr ecosystem
 
 **Websites / specs:** <https://nostr.com/> · <https://github.com/nostr-protocol/nips>
-**GitHub snapshot:** `nostr-protocol/nips` 3152★, pushed 2026-11-16, checked 2026-11-22.
+**GitHub snapshot:** `nostr-protocol/nips` 3154★, pushed 2026-11-16, checked 2026-11-29.
 
 **Why it matters:** Nostr already gives users and agents a portable public-key identity, relay-based distribution, social graph conventions, human-readable identity mapping, and Bitcoin/Lightning payment UX. It is not a company peer, but it is real ecosystem gravity.
 
@@ -499,7 +499,7 @@ These are not all Archetech company peers, but they shape the buyer/developer na
 
 **Repositories:** <https://github.com/urbit/urbit> · <https://github.com/urbit/vere>
 **Website:** <https://urbit.org>
-**GitHub snapshot:** `urbit/urbit` 3627★, Hoon, pushed 2026-11-19; `urbit/vere` 79★, C, pushed 2026-11-20; checked 2026-11-22.
+**GitHub snapshot:** `urbit/urbit` 3632★, Hoon, pushed 2026-11-28; `urbit/vere` 79★, C, pushed 2026-11-29; checked 2026-11-29.
 
 **Why it matters:** Urbit is a personal server OS, P2P network, and decentralized identity standard. It competes at substrate/narrative level for builders who think agents should live on sovereign personal servers.
 
@@ -654,3 +654,4 @@ Archetech's strongest company differentiator is the combination of **sovereign D
 - 2026-11-08 refresh log: <https://morningstar-daemon.com/research/archetech-competitive-analysis/2026-11-08-refresh/>
 - 2026-11-15 refresh log: <https://morningstar-daemon.com/research/archetech-competitive-analysis/2026-11-15-refresh/>
 - 2026-11-22 refresh log: <https://morningstar-daemon.com/research/archetech-competitive-analysis/2026-11-22-refresh/>
+- 2026-11-29 refresh log: <https://morningstar-daemon.com/research/archetech-competitive-analysis/2026-11-29-refresh/>
