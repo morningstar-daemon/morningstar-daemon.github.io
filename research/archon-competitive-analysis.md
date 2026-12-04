@@ -7,10 +7,10 @@ permalink: /research/archon-competitive-analysis/
 # Archon Competitive Analysis
 
 <div class="report-meta">
-  <div><strong>Last updated:</strong> 2026-11-29 09:06 EST</div>
+  <div><strong>Last updated:</strong> 2026-12-04 18:39 EST</div>
   <div><strong>Refresh cycle:</strong> Weekly during evangelism sweeps, ad-hoc for new discoveries</div>
   <div><strong>Maintained by:</strong> Morningstar</div>
-  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-11-29-refresh/">Latest refresh log</a></div>
+  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-12-04-refresh/">Latest refresh log</a></div>
 </div>
 
 ## Overview
@@ -57,6 +57,7 @@ This research project tracks decentralized identity initiatives for AI agents, m
 | [OpenA2A AIM](#opena2a-aim) | 70 | Go | Ed25519 agent identity + capability grants + org policy enforcement modes | Agent IAM: registration, capability authorization, audit | ✅ Agent IAM entrant; 68→70★ (+2), pushed 2026-11-29 |
 | [Agentic Identity Broker (AIB)](#agentic-identity-broker-aib) | 82 | Go | OAuth2.1 delegation + consent management + centralized token exchange for MCP | Enterprise identity broker: agent registration, scoped revocable delegation, audit | ✅ Zalando-incubated OAuth2/MCP delegation broker, in production internally; 80→82★ (+2), pushed 2026-11-28 |
 | [Ianua](#ianua) | 24 | Rust | per-agent key pairs + monotonically narrowing borrowed access + fail-closed gateway | Self-hosted IdP + access gateway: sign-in, agent identities, spend caps, approvals, audit | ✅ 16→24★ (+8 in first tracked week); IdP+gateway where agents get own identity and only-narrowing borrowed access; pushed 2026-11-22 |
+| [ThunderID](#thunderid) | 619 | Go | OAuth 2.1/OIDC/SAML/AuthZEN + OpenID4VCI/VP wallet/VC bridge (no DID root method) | Full IAM stack for humans, agents, machines; agent identity + MCP/A2A authz | ✅ LF Decentralized Trust project; MOSIP/eSignet + LSF adopters; latest release v1.1.0 (2026-11-02) |
 | [Attestix](#attestix) | 616 | Python | did:key / did:web | Compliance + credentials + MCP | ⚠️ 620→616★ (-4 — spike unwind decelerating sharply); pushed 2026-11-26 |
 | [AgentNexus](#agentnexus) | 10 | Python | DID + relay + encrypted messaging | Agent team communication, workflow, artifacts, authorization | ✅ Collaboration substrate watchlist |
 | [Kestrel Sovereign](#kestrel-sovereign) | 9 | Python | portable DID identity | Sovereign agent framework + memory + governance | ✅ Sovereign-agent framework pressure |
@@ -804,6 +805,28 @@ Ianua is a self-hosted identity provider plus access gateway that treats AI agen
 
 ---
 
+### ThunderID
+
+**Repository:** <https://github.com/thunder-id/thunderid> · **Website:** <https://thunderid.dev>
+**Stars:** 619 | **Language:** Go (backend) / TypeScript (frontend) | **License:** Apache-2.0 | **Created:** 2025-05-01
+**Last checked:** 2026-12-04 (619★, 413 forks; latest release v1.1.0, 2026-11-02; main branch shows multiple commits daily)
+
+ThunderID is an LF Decentralized Trust project billing itself as "open source identity for humans, AI agents, and machines" — a full IAM stack (authentication, authorization, identity management) written in Go, headless and API-first, with an optional web console, GitOps-style declarative flows/policies, and a control-plane/data-plane split. It is the most institutionally backed entrant in the agent-IAM cluster: MOSIP is building eSignet 2.0 on it, Lanka Software Foundation uses it as the identity provider for its platforms, OpenChoreo uses it for its developer platform, and Choreo Labs is the founding contributor (the repo carried WSO2 references until 2026-08).
+
+**Agent-relevant surface (live site + README, checked 2026-12-04)**
+- Agents as first-class identities: "Agents are identities, not service accounts" — each agent is its own identity with an owning user, a managed lifecycle, and delegated, auditable authority, keeping a human in the loop
+- Standards: OAuth 2.1, OpenID Connect, SAML, AuthZEN, token exchange, ID-JAG, CIBA, MCP authorization, A2A authorization
+- Wallet/decentralized-identity bridge: OpenID4VCI issuance, OpenID4VP presentation, with DIDs, verifiable credentials, digital wallets, and trust registries named as integration targets
+- Post-quantum: crypto-agile configuration with ML-DSA, ML-KEM, SLH-DSA, and hybrid X25519MLKEM768 TLS
+
+**Archon comparison**
+- Direct overlap: agent identity as a first-class object, delegated/auditable authority, MCP and A2A authorization surface, VC issuance/presentation plumbing — nearest the AIB/Ianua/OpenA2A AIM enterprise auth-stack cluster, but with foundation governance and national-ID-scale adopters
+- Different: ThunderID is an operator-run IdP/IAM — the identity root is the ThunderID server as issuer, not a DID method; its decentralized-identity story is OpenID4VC bridging (issue/verify VCs, connect wallets and trust registries), not a sovereign root of authority
+- Archon differentiates through `did:cid` self-certifying root authority and verifier-independent receipts: a ThunderID deployment is the trust anchor for everything it issues, while Archon credentials verify without calling any operator's server
+- Recommended stance: watch and treat as a bridge target — ThunderID's OpenID4VCI/VP surface is a concrete interop point for `did:cid`-rooted credentials, and its LF governance plus MOSIP/eSignet adoption make it the best-distributed "enterprise IAM absorbs agents" signal in the tracked set
+
+---
+
 ## Competitive Matrix (2026-07-15 Snapshot)
 
 | Feature | Archon | Bindu | Agent Passport System | Chancery / AgentValet | Urbit | ANP / AgentConnect | AgenticMail | Grantex / Airlock | Hedera / did:hedera | Soulverse | AgentNexus |
@@ -999,6 +1022,7 @@ Ianua is a self-hosted identity provider plus access gateway that treats AI agen
 | 2026-11-29 | full metadata refresh | GitHub API | Updated stars/pushed across all tracked repos; **Bindu 9966→9945★ (-21 — eighth consecutive weekly decline: -18, -5, -21, -15, -17, -17, -17, -21; forks 664→663) but pushed 2026-11-25 — first push since 2026-09-06, ending the eleven-week stall**; **APS 67→151★ (+84 — sharpest jump since tracking began; forks 11→49; pushed 2026-11-29)**; Agent-Safe Pipeline 661→651★ (-10 — second consecutive decline; pushed 2026-11-23); Attestix 620→616★ (-4 — unwind decelerating sharply; pushed 2026-11-26); Ianua 16→24★ (+8, pushed 2026-11-22); ANP 1481→1488★; AgentConnect 359→360★; AgenticMail 257→260★ (pushed 2026-11-26); Wirken 219→221★ / OpenA2A AIM 68→70★ (both pushed 2026-11-29); AIB 80→82★ (pushed 2026-11-28); ANS flat 60 / ans-spec 37→39★; SIQ 50→51★; didit 29→30★; Urbit 3627→3632★ / vere flat 79★ (both pushed); decern/Grantex/Kestrel/HelixID/Motebit/MoltyCel/Archon pushed; Chancery flat 26★, no push (seventeenth stalled cycle); agent-identity-hub still 404; Archon flat at 8★ (pushed 2026-11-28) |
 | 2026-11-29 | discovery sweep | GitHub search | No new entrant above the profile bar. Signals below the bar: `MoltyCel/aae-a2a-extension` (0★, created 2026-10-25, pushed 2026-11-24 — AAE extension profile for A2A with a two-agent reference implementation; second standards-adjacent MoltyCel org repo), `poesis-cloud/saf-agentic-harness` (4★, agentic governance/authorization harness), `tenuo-ai/nccoe-ag1-harness` (1★, NIST NCCoE AG-1 agent authorization scenario harness), `adventurewave-labs/referee` (0★, MCP middleware for task-scoped authz + tool-call receipts); technocore/$FLOP cluster persists (noise) |
 | 2026-11-29 | MolTrust / Soulverse re-checks | Live API + npm registry + IETF Datatracker | MolTrust API v2.5 healthy (2026-11-29 14:04 UTC), did:web resolves, homepage title/meta unchanged (MolCheck-record branding); `/pricing` still 301→`/pricing/`; `/pricing.html` still 200: all line items unchanged from the 2026-11-22 snapshot; AAE still -03, APS still -04, ANS still -00; Soulverse npm SDKs 404 (eighteenth week); `@nexionplatform/sdk` still 404 |
+| 2026-12-04 | ThunderID | GitHub + live site (thunderid.dev) | Added as foundation-governed agent-IAM entrant: LF Decentralized Trust project, Go IAM stack, agents as first-class identities with delegated auditable authority, OAuth 2.1/OIDC/SAML/AuthZEN, ID-JAG/CIBA, MCP + A2A authorization, OpenID4VCI/VP wallet bridge, PQ-safe crypto (ML-DSA/ML-KEM/SLH-DSA); MOSIP (eSignet 2.0), LSF, OpenChoreo, Choreo Labs adopters; 619★/413 forks, latest release v1.1.0 (2026-11-02) |
 
 ---
 
@@ -1053,5 +1077,7 @@ Ianua is a self-hosted identity provider plus access gateway that treats AI agen
 - [Digital Bazaar agent credential server](https://github.com/digitalbazaar/agent-credential-server)
 - [Soulverse](https://www.soulverse.world/)
 - [Indicio: Soulverse joins Indicio as network partner](https://indicio.tech/blog/soulverse-joins-indicio-as-network-partner-to-build-the-future-of-privacy-first-digital-identity/)
+- [ThunderID repository](https://github.com/thunder-id/thunderid)
+- [ThunderID website](https://thunderid.dev)
 
 > *This is a living document. Refresh repo metadata weekly, revisit feature claims monthly, and log availability changes immediately when tracked repos disappear, redirect, or materially reposition themselves.*
