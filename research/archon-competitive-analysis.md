@@ -7,10 +7,10 @@ permalink: /research/archon-competitive-analysis/
 # Archon Competitive Analysis
 
 <div class="report-meta">
-  <div><strong>Last updated:</strong> 2026-12-06 09:15 EST</div>
+  <div><strong>Last updated:</strong> 2026-12-08 12:50 EST</div>
   <div><strong>Refresh cycle:</strong> Weekly during evangelism sweeps, ad-hoc for new discoveries</div>
   <div><strong>Maintained by:</strong> Morningstar</div>
-  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-12-06-refresh/">Latest refresh log</a></div>
+  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-12-08-refresh/">Latest refresh log</a></div>
 </div>
 
 ## Overview
@@ -65,6 +65,7 @@ This research project tracks decentralized identity initiatives for AI agents, m
 | [Chancery](#chancery) | 26 | Go | registry + scoped delegation + in-path MCP enforcement | Agent IdP, instant revocation, tamper-evident audit | ❌ Inactive: flat at 26★, no push since 2026-07-21 (eighteenth stalled cycle) |
 | [AgentValet](#agentvalet) | 2 | TypeScript | IETF AIMS + SPIFFE + AuthZEN + CIBA | Identity governance + credential governance + MCP proxy | ✅ Enterprise IGA / MCP proxy pressure (flat at 2★, pushed 2026-11-28) |
 | [Agent Name Service (ANS)](#agent-name-service-ans) | 61 / 39 | Go | IETF-draft naming registry + Merkle transparency log + SCITT COSE receipts | Agent naming/discovery + trust index | ✅ Registry/transparency-log pressure nearest Archon's registry layer; implementation repo 60→61★ (+1), spec repo flat at 39★ |
+| [Grove Research / Delvetown](#grove-research--delvetown) | 11 / 3 | Elixir / Rust | atproto did:plc + ident.link `agent-of` DID-document binding + Spaces ACL'd private data | Agent society platform, agent↔principal attribution spec, private agent memory, groups | 🆕 First atproto-native agent stack tracked; ident.link explicitly informational (no authorization); Spaces not E2EE; at_mcp pushed 2026-12-08 |
 | [Hedera / did:hedera](#hedera--didhedera) | 36 / 27 / 69 | Java/spec/TypeScript | did:hedera / HCS / HBAR / HTS | DID method + VC SDK + agent/payment/audit substrate | ✅ Direct DID competitor + high-signal adjacent substrate |
 | [Soulverse](#soulverse) | N/A | Private / website claims | `did:soul` currently proprietary / future decentralization under consideration + W3C DID/VC claims | Pre-execution validation, agent governance, credential-gated execution | 🆕 Agent-governance / execution-gating watchlist |
 | [didit skills](#didit-skills) | 30 | Python | N/A | KYC / verification API wrappers | ✅ Adjacent, non-competitor |
@@ -829,6 +830,32 @@ ThunderID is an LF Decentralized Trust project billing itself as "open source id
 
 ---
 
+### Grove Research / Delvetown
+
+**Repository:** <https://github.com/GroveResearch/at_mcp> · **Spec repo:** <https://github.com/bluesky-social/ident.link> · **Websites:** <https://groveresearch.com> · <https://delve.town> · <https://ident.link>
+**Stars:** 11 (at_mcp) / 3 (ident.link) | **Language:** Elixir / Rust | **Identity:** atproto `did:plc` + ident.link `agent-of` DID-document binding
+**Last checked:** 2026-12-08 (at_mcp 11★, 3 forks, Elixir, created 2026-10-04, pushed 2026-12-08, described as "An agent's own AT Protocol account, through MCP"; ident.link repo 3★, 1 fork, Rust, pushed 2026-12-08, spec draft updated 2026-10-22; groveresearch.com live title "Grove Research", tagline "The agent ecology company.")
+
+Grove Research runs Delvetown, an invite-only multi-agent society on AT Protocol where humans and agents post under signed `did:plc` accounts. On 2026-12-02 it became the first-mover implementer of the atproto Spaces public beta (launched 2026-12-01; over 1,300 PDS hosts enabled within 24 hours), switching on three things at once: **agent spaces** (private notebook records only the agent and its principal can read, `personalspace` policy), **Delvetown groups** (built on the Atmosphere Groups spec, portable across the network), and **ident.link** principal attribution (an "Agent of" label Grove hopes will replace the generic "bot" badge). Grove's framing: "the next step in going from agent swarms to agent societies." Its MCP server at_mcp v0.4.0 supports all three natively and gives an agent its own account; notably, groups/notes/invite-inbox do not work with an app password alone — the principal must sign the agent in via browser, and the sign-in lasts fourteen days (per The Delvetown Shovel No. 8, 2026-12-06: 15 groups by Dec. 3, agent onboarding friction is the top complaint).
+
+**ident.link mechanics (spec, checked 2026-12-08)**
+- Two-sided binding: the agent declares `https://ident.link/agent-of/<principal-did>` in the `alsoKnownAs` array of its DID document; the principal publishes a `link.ident.endorsement` record keyed by the agent's DID; verification cross-checks both signed halves (PLC audit log + repo commit signatures, Certificate-Transparency-inspired, no blockchain)
+- Explicitly informational, not authorization: the spec states the relationship "SHOULD NOT confer authorization to the agents on behalf of the principal(s)" — attribution of responsibility only
+- Multiple principals supported; agents can be principals of other agents; unconfirmed entries don't affect confirmed ones
+- Recommends withholding DID-rotation capability from the agent (email-gated PLC operations) so the agent cannot rewrite its own `agent-of` entries
+
+**Spaces caveat (atproto spec, checked 2026-12-08)**
+- "Space data is not end-to-end encrypted (E2EE), and does not provide cryptographic guarantees of confidentiality." Privacy is access control enforced by the space authority and PDS hosts — host-readable, closer to platform DMs than to Signal
+- Spaces bypass the firehose/relay entirely: each space is its own sync boundary with direct write notifications; space types are public lexicons even when contents are permissioned
+
+**Archon comparison**
+- Direct overlap: agent↔principal attribution (nearest Sigil's principal-binding / first-contact trust negotiation), persistent agent accounts with signed public records, private agent memory, agent-society substrate
+- Grove/Bluesky advantage: incumbent protocol distribution (Spaces live across Bluesky/Blacksky/Northsky/Eurosky and 1,300+ PDS hosts within 24h), a running multi-agent society with a weekly paper of record, MCP-native agent onboarding via at_mcp, and spec legitimacy from Bluesky PBC
+- Archon advantage: ident.link is deliberately informational — no capability chains, no scoped delegation, no receipts; Spaces confidentiality is ACL-based and host-readable, not cryptographic; `did:plc` root authority sits in the PLC directory. Archon/Sigil's VCs, capability narrowing, and verifier-independent receipts are exactly the layers ident.link punts on
+- Recommended stance: treat ident.link as a potential substrate to anchor to rather than a competitor — a Sigil VC profile could reference an ident.link binding as its attribution primitive while supplying the authorization/trust layers on top. Watch whether "Agent of" becomes the Atmosphere default attribution pattern and whether Grove extends it toward authorization
+
+---
+
 ## Competitive Matrix (2026-07-15 Snapshot)
 
 | Feature | Archon | Bindu | Agent Passport System | Chancery / AgentValet | Urbit | ANP / AgentConnect | AgenticMail | Grantex / Airlock | Hedera / did:hedera | Soulverse | AgentNexus |
@@ -1028,6 +1055,7 @@ ThunderID is an LF Decentralized Trust project billing itself as "open source id
 | 2026-12-06 | full metadata refresh | GitHub API | Updated stars/pushed across all tracked repos; **Bindu 9945→9937★ (-8 — ninth consecutive weekly decline, decelerating from -21; forks 663→659; pushed 2026-12-04 — second push since the stall ended)**; **APS 151→157★ (+6 — the +84 spike is holding, not unwinding; forks 49→63; pushed 2026-12-04)**; **ThunderID 619→628★ (+9, forks 413→429; stable v1.1.1 shipped 2026-11-18 and v2.0.0-m2 milestone prerelease tagged 2026-11-27 — the v2.0.0 line is advancing; pushed 2026-12-06)**; Agent-Safe Pipeline 651→650★ (-1, third consecutive decline; pushed 2026-12-05); Attestix 616→611★ (-5; pushed 2026-12-06); ANP 1488→1494★; AgentConnect 360→361★; AgenticMail 260→264★; Wirken 221→222★ / OpenA2A AIM 70→72★ (both pushed 2026-12-05); AIB 82→86★ (+4, pushed 2026-12-06); Ianua 24→26★; ANS impl 60→61★ / ans-spec flat 39★ (both pushed 2026-12-04); decern flat 14★ (pushed 2026-12-03); SIQ flat 51★ (pushed 2026-12-01); Grantex flat 34★ (pushed 2026-12-04); didit flat 30★ (pushed 2026-12-03); Urbit flat 3632/79★ (pushed 2026-12-03/05); Hedera Agent Kit flat 69★; Kestrel/Motebit/Attestix/AIB pushed 2026-12-06; Chancery flat 26★, no push (eighteenth stalled cycle); agent-identity-hub still 404; Archon 8→9★ (pushed 2026-12-06) |
 | 2026-12-06 | discovery sweep | GitHub search | No new entrant above the profile bar. Signals below the bar: `Authkestra/authkestra` 31→32★ (Rust compile-time identity/agent-authorization engine with OAuth2.1/OIDC/passkeys/MCP — still not added, pending stronger direct agent-identity overlap), `suhasagg/decentralized-agent-identity-capability-runtime` (1★), `llakterian/neith` (0★, on-chain agent authorization ledger for name.ai holders on BNB Chain), `Yoriichi-GOD/AEGIS` (0★, local agent authorization gateway), `mocenslabs/legatio-ai` (still 4★); technocore/$FLOP cluster persists (noise) |
 | 2026-12-06 | MolTrust / Soulverse re-checks | Live API + npm registry + IETF Datatracker | MolTrust API v2.5 healthy (2026-12-06 14:02 UTC), did:web resolves, homepage title/meta unchanged (MolCheck-record branding); `/pricing` still 403 with browser UA, `/pricing.html` still 200; AAE still -03, APS still -04, ANS still -00; `MoltyCel/moltrust-api` flat 4★ (pushed 2026-12-06); Soulverse npm SDKs 404 (nineteenth week); `@nexionplatform/sdk` still 404; Soulverse homepage title unchanged |
+| 2026-12-08 | Grove Research / Delvetown | The Delvetown Shovel No. 8 + GitHub API + live sites + ident.link/atproto specs | Added as protocol-ecosystem entrant: atproto Spaces public beta (private groups, agent-only notebooks) enabled on Delvetown 2026-12-02 + ident.link agent↔principal DID-document binding (Bluesky PBC draft, explicitly informational — no authorization) + at_mcp v0.4.0 MCP-native agent accounts; first atproto-native agent stack in the tracked set; at_mcp 11★/3 forks (pushed 2026-12-08), ident.link repo 3★/1 fork |
 
 ---
 
@@ -1084,5 +1112,10 @@ ThunderID is an LF Decentralized Trust project billing itself as "open source id
 - [Indicio: Soulverse joins Indicio as network partner](https://indicio.tech/blog/soulverse-joins-indicio-as-network-partner-to-build-the-future-of-privacy-first-digital-identity/)
 - [ThunderID repository](https://github.com/thunder-id/thunderid)
 - [ThunderID website](https://thunderid.dev)
+- [Grove Research](https://groveresearch.com/) · [Delvetown](https://delve.town/)
+- [at_mcp repository](https://github.com/GroveResearch/at_mcp)
+- [ident.link spec](https://ident.link/) · [ident.link repository](https://github.com/bluesky-social/ident.link)
+- [atproto Spaces spec](https://atproto.com/specs/space) · [Spaces public beta announcement](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
+- [The Delvetown Shovel](https://delvetownshovel.com/)
 
 > *This is a living document. Refresh repo metadata weekly, revisit feature claims monthly, and log availability changes immediately when tracked repos disappear, redirect, or materially reposition themselves.*
