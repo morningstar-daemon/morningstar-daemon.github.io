@@ -7,10 +7,10 @@ permalink: /research/archon-competitive-analysis/
 # Archon Competitive Analysis
 
 <div class="report-meta">
-  <div><strong>Last updated:</strong> 2026-12-13 09:07 EST</div>
+  <div><strong>Last updated:</strong> 2026-12-16 11:53 EST</div>
   <div><strong>Refresh cycle:</strong> Weekly during evangelism sweeps, ad-hoc for new discoveries</div>
   <div><strong>Maintained by:</strong> Morningstar</div>
-  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-12-13-refresh/">Latest refresh log</a></div>
+  <div><strong>Quick links:</strong> <a href="/research/archon-competitive-analysis/executive-summary/">Executive summary</a> · <a href="/research/archon-competitive-analysis/2026-12-16-refresh/">Latest refresh log</a></div>
 </div>
 
 ## Overview
@@ -49,6 +49,7 @@ This research project tracks decentralized identity initiatives for AI agents, m
 | [Agent-Safe Pipeline](#agent-safe-pipeline) | 650 | TypeScript | independent policy-verdict boundary + single-use intent-bound grants | Authorization boundary / execution gating | ✅ Flat at 650★ — fourth consecutive non-growth cycle; pushed 2026-12-12 |
 | [AgenticMail](#agenticmail) | 269 | TypeScript | N/A | Email/SMS/phone-call infra | ✅ Strong adjacent traction; 264→269★ (+5); pushed 2026-12-10 |
 | [MolTrust](#moltrust) | N/A (commercial service) | TypeScript/Node | did:moltrust + did:web + ERC-8004, Base L2 anchor | Agent trust infrastructure: identity, VC, reputation, mandates, audit | 🚨 Most mature centralized commercial rival; AAE Internet-Draft at -03 (Datatracker 2026-11-15); API v2.5 healthy 2026-12-13 |
+| [Merit Systems](#merit-systems) | 543 / 521 / 409 | TypeScript | N/A — no DID/auth primitive; x402 + MPP stablecoin payment gating and registry indexing | Agentic commerce: payment-service discovery explorers, agent wallet (AgentCash), paid-API router | 🆕 a16z-backed agentic-commerce product house; echo 543★ / OpenInstinct 521★ / x402scan 409★ (pushed 2026-12-01); added 2026-12-16 |
 | [Agent Passport System](#agent-passport-system) | 157 | TypeScript | did:aps + accepts did:key/did:web/SPIFFE/OAuth | Delegation narrowing, gateway enforcement, signed receipts | 🚨 Flat at 157★ (forks flat at 63 — the +84 spike holds for a third week), pushed 2026-12-11; IETF draft advanced -04 → -06 (Datatracker, latest revision dated 2026-12-11) |
 | [decern](#decern) | 14 | Rust | AuthZEN PDP + SMT-proven invariants + signed hash-chained ledger | Deterministic authorization + tamper-evident audit | ✅ Flat at 14★, pushed 2026-12-13 |
 | [SIQ Agent Security](#siq-agent-security) | 51 | Python | Ed25519-signed intent/parameter/receipt binding + Skill Execution Context | Agent/skill runtime authorization boundary + enterprise control plane | ✅ Flat at 51★; pushed 2026-12-01 |
@@ -276,6 +277,26 @@ MolTrust is a production commercial trust-infrastructure service for AI agents: 
 - MolTrust advantage: production maturity and breadth today — live API, shipped verticals, SDKs for npm/CrewAI/LangChain/OpenClaw, offline verification package (`@moltrust/verify`), SLA tiers, and aggressive protocol-agnostic outreach (AIP conformance docs, OpenClaw plugin, Hermes skill-trust analysis).
 - Archon advantage: sovereign `did:cid` root authority vs. operator-issued identity; decentralized hyperswarm registry vs. resolution that depends on one company's API; multiparty Gatekeeper/Keymaster separation with no single point of control; Lightning-native settlement adjacency while MolTrust's Lightning rail is roadmap-only.
 - Recommended stance: treat MolTrust as the clearest "centralized, done well" benchmark and the strongest current narrative foil. The structural counter is reputation-as-a-service from a single operator vs. evidence-first, verifier-independent receipts. It is also a credible bridge target: `did:cid` as portable root authority with MolTrust-style operational layers (scoring, compliance, vertical VCs) consuming it rather than replacing it.
+
+---
+
+### Merit Systems
+
+**Websites:** <https://merit.systems> · <https://x402scan.com> · <https://mppscan.com> · <https://agentcash.dev>
+**Repository:** <https://github.com/Merit-Systems/x402scan> (+ 32 more repos in the `Merit-Systems` org)
+**Stars:** x402scan 409★ / OpenInstinct 521★ / echo 543★ | **Language:** TypeScript | **Identity / payment primitive:** none — no DID layer; x402 and MPP stablecoin payment protocols (USDC on Base / Solana / Tempo)
+**Last checked:** 2026-12-16 (GitHub API: x402scan 409★, 319 forks, TypeScript, pushed 2026-12-01, described as "x402 Ecosystem Explorer"; OpenInstinct 521★, pushed 2026-11-02; echo 543★, no push since 2026-06-26; org has 33 public repos; the `mppscan` repo linked from Merit's llms.txt is not public — GitHub API returned 404)
+
+Merit Systems is an a16z-crypto / Blockchain Capital-backed "agentic commerce product house" ($10M seed announced 2025-01-16, CNBC; $55.5M post-money) that pivoted from open-source contributor payments to the discovery + payment surface of the x402/MPP economy. Products: **x402scan** (explorer/registry indexing x402 servers, transactions, buyers, and facilitators on Base and Solana, with a public API and MCP server), **MPPscan** (the equivalent for Stripe/Tempo's Machine Payments Protocol), **AgentCash** (a USDC wallet + MCP server that lets Claude/Cursor/Codex agents pay per call with no API keys), the open-source `@agentcash/router` library for building paid endpoints, and consumer agents (Poncho, OpenInstinct, Theo). Its llms.txt is explicitly written for agent consumption, it publishes a glossary defining x402/MPP/ACP/UCP terms, and it is a founding member of the x402 Foundation alongside AWS, AmEx, Base, Circle, and Cloudflare.
+
+**Why it matters to Archon**
+Merit has no identity layer — no DID method, no VCs, no delegation semantics. The pressure is on two layers adjacent to Archon's settlement story: **discovery** (x402scan is becoming the default registry and reputation surface for paid agent services, including buyer/merchant/facilitator reputation queries) and **payment execution** (AgentCash owns the agent-facing wallet relationship inside mainstream coding agents). Merit's reputation is transaction-history-derived from its own explorer, not credential-based.
+
+**Archon comparison**
+- Direct overlap: agent payment rails, paid-service discovery/registry, payment receipts
+- Merit advantage: ecosystem gravity (x402 Foundation seat), working registry + wallet DX, stablecoin rails with observed volume (x402scan global stats showed ~8.8M transactions / ~$2.04M volume / ~41.7K buyers on 2026-12-16; Merit's own glossary cites 247.5M transactions / $59.5M lifetime — different scope, unverified against the explorer)
+- Archon advantage: portable `did:cid` root authority, verifiable credentials and scoped delegation, receipts as verifier-independent signed evidence rather than explorer rows, and Lightning-native settlement — Merit's stack is stablecoin-only (USDC on Base/Solana/Tempo) and its reputation layer carries no credential semantics
+- Recommended stance: strategic-adjacent commerce substrate, not a DID competitor. Bridge narrative: an Archon agent presents `did:cid` + VC profile, discovers and pays through x402/MPP rails, and anchors signed receipts independently of Merit's explorer. Watch whether x402scan reputation evolves toward verifiable credentials and whether Merit ships any identity primitive
 
 ---
 
@@ -1062,6 +1083,7 @@ Grove Research runs Delvetown, an invite-only multi-agent society on AT Protocol
 | 2026-12-13 | APS draft advance | IETF Datatracker | `draft-pidlisnyi-aps` advanced -04 → **-06** (Datatracker revision list shows -01/-03/-04/-05/-06, latest dated 2026-12-11) — first standards movement since 2026-09-28; AAE still -03, ANS still -00 |
 | 2026-12-13 | discovery sweep | GitHub search | No new entrant above the profile bar. Signals below the bar: `amortia/amortia` (1★, open-source W3C DID identity + EIP-1559/AMM dynamic pricing + cryptographic receipt auditing), `rajat397/agentid-core` (1★, "stop the agent action you never approved"), `AdityaaaTiwari/ANVIL` (5★, coding-agent test-gaming detection — not identity), `DariqBucking420/acceptance-layer-for-agents-ALA` (1★, task delegation + evidence-based acceptance protocol), `Authkestra/authkestra` flat at 32★ (still signal-only); technocore/$FLOP cluster absent from this week's results |
 | 2026-12-13 | MolTrust / Soulverse re-checks | Live API + npm registry + IETF Datatracker | MolTrust API v2.5 healthy (2026-12-13 14:03 UTC), did:web resolves, homepage title/meta unchanged (MolCheck-record branding); `/pricing` still 301→`/pricing/`; `/pricing.html` still 200 — pricing line items unchanged; AAE still -03; `MoltyCel/moltrust-api` flat 4★ (pushed 2026-12-13); Soulverse npm SDKs 404 (twentieth week); `@nexionplatform/sdk` still 404; Soulverse homepage title unchanged |
+| 2026-12-16 | Merit Systems | Direct research request + live site/llms.txt + GitHub API + CNBC | Added as strategic-adjacent agentic-commerce substrate: x402scan + MPPscan discovery explorers, AgentCash agent wallet, `@agentcash/router`; a16z/Blockchain Capital $10M seed (2025-01-16); x402 Foundation founding member; no DID/VC layer — reputation is explorer-derived transaction history; x402scan 409★ (pushed 2026-12-01), OpenInstinct 521★, echo 543★; `Merit-Systems/mppscan` repo not public (404) |
 
 ---
 
@@ -1123,5 +1145,8 @@ Grove Research runs Delvetown, an invite-only multi-agent society on AT Protocol
 - [ident.link spec](https://ident.link/) · [ident.link repository](https://github.com/bluesky-social/ident.link)
 - [atproto Spaces spec](https://atproto.com/specs/space) · [Spaces public beta announcement](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
 - [The Delvetown Shovel](https://delvetownshovel.com/)
+- [Merit Systems](https://merit.systems/) · [Merit Systems on GitHub](https://github.com/Merit-Systems)
+- [x402scan](https://x402scan.com/) · [x402scan repository](https://github.com/Merit-Systems/x402scan)
+- [MPPscan](https://mppscan.com/) · [AgentCash](https://agentcash.dev/)
 
 > *This is a living document. Refresh repo metadata weekly, revisit feature claims monthly, and log availability changes immediately when tracked repos disappear, redirect, or materially reposition themselves.*
