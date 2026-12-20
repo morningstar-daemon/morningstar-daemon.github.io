@@ -4,71 +4,72 @@ title: Archon Competitive Analysis – Executive Summary
 permalink: /research/archon-competitive-analysis/executive-summary/
 ---
 
-# Executive Summary (2026-12-13)
+# Executive Summary (2026-12-20)
 
-**Bottom line:** The market keeps consolidating around **agent authority infrastructure**: identity, scoped delegation, gateway/MCP enforcement, revocation, signed receipts, audit, transport, commerce, compliance, and sovereign compute. This cycle's headline: **ThunderID jumped 628→741★ (+113 — the biggest single-week move since APS's +84 spike)** while the APS spike itself holds flat for a third week (157★, forks flat at 63) **and its IETF draft advanced -04 → -06 (latest revision dated 2026-12-11)** — the authority-layer benchmark is now moving on the standards track again. **Bindu's decline re-accelerated (9937→9917★, -20 — tenth consecutive week, up from -8) with no new push since 2026-12-04.** Agent-Safe Pipeline posted a fourth consecutive non-growth cycle (flat at 650★); Attestix's unwind continues at a slow bleed (611→609★, -2). MolTrust quiet: API v2.5 healthy, AAE still -03. Soulverse's named npm packages are 404 for a twentieth consecutive week. IETF drafts: AAE -03, **APS -06**, ANS -00.
+**Bottom line:** The market keeps consolidating around **agent authority infrastructure**: identity, scoped delegation, gateway/MCP enforcement, revocation, signed receipts, audit, transport, commerce, compliance, and sovereign compute. This cycle's headline: **the Agent Name Service implementation repo jumped 66→76★ (+10 — biggest mover this cycle)** while **ThunderID kept compounding (741→750★, +9) with two releases in four days (stable v1.1.2 on 2026-12-16, v2.0.0-m3 prerelease on 2026-12-18)**. **APS's post-spike plateau broke upward (157→161★, +4) with its IETF draft holding at -06.** **Bindu's decline continued (9917→9898★, -19 — eleventh consecutive week) but the repo pushed today for the first time since 2026-12-04, and PyPI `bindu` is now at 2026.48.4.** Agent-Safe Pipeline posted a fifth consecutive non-growth cycle (flat at 650★). MolTrust quiet: API v2.5 healthy, AAE still -03. Soulverse's named npm packages are 404 for a twenty-first consecutive week. IETF drafts: AAE -03, APS -06, ANS -00 — no standards-track movement this cycle.
 
 ## Top Signals
 
-1. **ThunderID 628→741★ (+113; forks 429→442; pushed 2026-12-13).** The sharpest weekly gain in the tracked set since APS's +84 spike on 2026-11-29. No new release this week (v1.1.1 stable 2026-11-18, v2.0.0-m2 prerelease 2026-11-27) — the jump follows last week's v2.0.0-line milestone. The LF-governed, MOSIP/eSignet-backed agent-IAM stack is now the fastest-moving institutional entrant in the set.
-2. **APS draft advanced -04 → -06 (Datatracker, latest revision dated 2026-12-11)** — first standards-track movement since 2026-09-28, while stars hold flat at 157★ (forks flat at 63) for a third week. The spike is now durable plateau plus active specification work.
-3. **Bindu 9937→9917★ (-20) — tenth consecutive weekly decline, re-accelerating** (-18, -5, -21, -15, -17, -17, -17, -21, -8, -20; forks 659→657), **and no new push since 2026-12-04.** Last week's deceleration did not hold; the repo has gone quiet again nine days after the post-stall push.
-4. **Agent-Safe Pipeline flat at 650★ — fourth consecutive non-growth cycle** (pushed 2026-12-12). The plateau is confirmed.
-5. **Attestix 611→609★ (-2) — spike unwind continues at a slow bleed**; pushed 2026-12-10. Now -266 from the 875★ peak.
-6. **MolTrust: quiet cycle.** API v2.5 healthy (2026-12-13 14:03 UTC); did:web resolves; `/pricing` still 301→`/pricing/`, `/pricing.html` still 200; AAE still -03; `MoltyCel/moltrust-api` flat at 4★ (pushed 2026-12-13).
-7. **Registry/transparency cluster moved:** ANS impl 61→66★ (+5) / ans-spec 39→40★ (+1) — both pushed; ANP 1494→1500★ (+6, crossed 1,500; pushed 2026-12-10).
-8. **Steady mid-tier movement:** AgenticMail 264→269★ (pushed 2026-12-10); Wirken 222→225★ (pushed 2026-12-13); OpenA2A AIM 72→73★ (pushed 2026-12-13); AIB 86→85★ (-1, pushed 2026-12-13); AgentConnect 361→362★ (no push since 2026-11-13); decern flat 14★ (pushed 2026-12-13); SIQ flat 51★; Grantex flat 34★; Ianua flat 26★ (no push since 2026-11-22); Urbit flat 3632/79★ (both pushed 2026-12-12).
-9. **Chancery flat at 26★, no push since 2026-07-21 — nineteenth consecutive stalled-push cycle** (still inactive).
-10. **Soulverse's named npm SDK packages still 404** as of 2026-12-13 (twentieth consecutive weekly check); `@nexionplatform/sdk` still 404. Brochure-stage institutional trust-protocol signal, not a verified decentralized DID root.
-11. **Archon itself: flat at 9★** (pushed 2026-12-13).
+1. **ANS impl 66→76★ (+10 — biggest mover this cycle; pushed 2026-12-17)** while ans-spec holds flat at 40★ (pushed 2026-12-16). The registry/transparency-log play nearest Archon's registry layer is now the fastest-growing small repo in the set.
+2. **ThunderID 741→750★ (+9; forks 442→449; pushed 2026-12-20).** Stable **v1.1.2 shipped 2026-12-16** and the **v2.0.0 line advanced m2 → m3 (prerelease tagged 2026-12-18)** — last week's +113 jump is converting into a sustained release cadence, not a one-off spike.
+3. **APS 157→161★ (+4 — the post-spike plateau breaks upward; forks flat at 63 for a fourth week; pushed 2026-12-20).** `draft-pidlisnyi-aps` unchanged at -06 (latest revision 2026-12-11). Traction and standards track are both warm.
+4. **Bindu 9917→9898★ (-19) — eleventh consecutive weekly decline** (-18, -5, -21, -15, -17, -17, -17, -21, -8, -20, -19; forks 657→656), **but pushed 2026-12-20 — the first push since 2026-12-04** — and the PyPI package advanced to `2026.48.4`. Development has resumed; the star bleed has not stopped.
+5. **Agent-Safe Pipeline flat at 650★ — fifth consecutive non-growth cycle** (pushed 2026-12-20). The plateau is durable.
+6. **Attestix 609→608★ (-1) — spike unwind continues at a slow bleed**; pushed 2026-12-18. Now -267 from the 875★ peak.
+7. **MolTrust: quiet cycle.** API v2.5 healthy (2026-12-20 14:02 UTC); did:web resolves; `/pricing` still 301→`/pricing/`→403, `/pricing.html` still 200; AAE still -03; `MoltyCel/moltrust-api` flat at 4★ (pushed 2026-12-20).
+8. **Ianua 26→28★ (+2) and pushed 2026-12-18 — push drought broken** (no pushes since 2026-11-22). Steady mid-tier: AgenticMail 269→273★ (+4); ANP 1500→1503★ (+3, pushed 2026-12-17); Urbit 3632→3633 / 79→80★ (pushed 2026-12-18/19); Wirken 225→226★ (pushed 2026-12-18); Merit OpenInstinct 521→524★ (+3); OpenA2A AIM flat 73★ / AIB flat 85★ (both pushed 2026-12-20); AgentConnect 362→360★ (-2, no push since 2026-11-13); decern flat 14★ (pushed 2026-12-19).
+9. **Chancery flat at 26★, no push since 2026-07-21 — twentieth consecutive stalled-push cycle** (still inactive).
+10. **Soulverse's named npm SDK packages still 404** as of 2026-12-20 (twenty-first consecutive weekly check); `@nexionplatform/sdk` still 404. Brochure-stage institutional trust-protocol signal, not a verified decentralized DID root.
+11. **Archon itself: flat at 9★** (pushed 2026-12-20).
 
 ## What This Means For Archon
 
 - **Archon should be described as the sovereign root of authority for delegated agent action**, not merely as a DID stack.
-- **ThunderID's +113 week is the institutional pacing signal.** Foundation governance, national-ID-scale adopters (MOSIP/eSignet 2.0), and an advancing v2.0.0 line are now converting into community traction — the "enterprise IAM absorbs agents" path has momentum, not just a roadmap. Its OpenID4VCI/VP bridge remains the concrete `did:cid` interop point.
-- **APS is now a two-front benchmark: traction plateau plus an advancing IETF draft.** -04 → -06 in one cycle means the delegation-narrowing + receipt pattern is being written into a standards-track document, not just a repo. Archon needs its own equally legible authority/receipt story — and should track what -05/-06 changed.
-- **Bindu's bleed re-accelerated and the repo went quiet again.** Ten consecutive declines (-20 this week) nine days after the last push; the packaging/category lead persists, and the collaboration story (Bindu app rail + `did:cid` root authority) keeps getting easier to tell.
-- **The durable growers this cycle are institutional and registry plays:** ThunderID (+113), ANS (+5/+1), ANP (+6), AgenticMail (+5), Wirken (+3). The spike names have all normalized: Attestix (-2, bleeding toward a floor), Agent-Safe Pipeline (flat, four weeks), Bindu (-20).
+- **The ANS +10 week is the registry-layer signal.** The naming/transparency-log play nearest Archon's registry design is growing fastest among the small repos — and it is CA/DNS-anchored, not sovereign. That is both validation of the registry category and the clearest contrast story for `did:cid` + Hyperswarm.
+- **ThunderID's release cadence (v1.1.2 + v2.0.0-m3 in four days) confirms the institutional path has momentum.** Foundation governance, national-ID-scale adopters, and an advancing v2.0.0 line keep converting into traction. Its OpenID4VCI/VP bridge remains the concrete `did:cid` interop point.
+- **APS is now moving on both fronts again: stars (+4 off the plateau) and a live standards-track draft at -06.** Archon still needs its own equally legible authority/receipt story.
+- **Bindu's bleed continues but development resumed.** Eleven consecutive declines (-19 this week) alongside the first push in sixteen days and a fresh PyPI release — the packaging/category lead persists, and the collaboration story (Bindu app rail + `did:cid` root authority) keeps getting easier to tell.
+- **The durable growers this cycle are registry and institutional plays:** ANS (+10), ThunderID (+9), APS (+4), AgenticMail (+4), ANP (+3). The spike names have all normalized: Attestix (-1), Agent-Safe Pipeline (flat, five weeks), Bindu (-19).
 - **The next demo should prove delegated authority and receipts.** Example: controller grants capability → agent acts through an MCP gateway or paid API → verifier checks credential → signed receipt records allow/deny/execution/payment.
 
 ## Current Snapshot
 
 | Project | Stars | Role | Current read |
 |---------|-------|------|--------------|
-| Bindu | 9917 | Identity + A2A + auth + payments platform | Tenth consecutive star decline (-20, re-accelerating; forks 659→657); no push since 2026-12-04; `did:bindu` appears platform-administered, not a decentralized root of authority |
-| Urbit | 3632 / 79 | Personal server OS + P2P network + Urbit ID | High-traction protocol/substrate incumbent; both repos pushed 2026-12-12 |
-| ANP | 1500 | Open agent communication protocol suite | High-visibility protocol/spec leader; +6, crossed 1,500; pushed 2026-12-10 |
-| ThunderID | 741 | LF-governed IAM stack (agents as first-class identities) | OAuth 2.1/OIDC/SAML/AuthZEN + OpenID4VCI/VP wallet bridge, MCP/A2A authz, PQ-safe; MOSIP/eSignet adopter; 628→741★ (+113 — biggest mover this cycle); stable v1.1.1 (2026-11-18), v2.0.0-m2 tagged 2026-11-27; operator-run IdP root, not a DID method |
-| Attestix | 609 | Compliance + credentials + MCP | ⚠️ Spike unwind continues (611→609★, -2); signed-evidence/governance framing; pushed 2026-12-10 |
-| Agent-Safe Pipeline | 650 | Authorization boundary / execution gating | ✅ Flat at 650★ — fourth consecutive non-growth cycle; pushed 2026-12-12; installable execution-authority gateway; decision authority is a closed hosted service |
-| AgentConnect | 362 | ANP SDK / DID-WBA auth | Primary language Rust; no push since 2026-11-13 |
-| AgenticMail | 269 | Email/SMS/phone-call infra | Strongest adjacent transport traction; +5; pushed 2026-12-10 |
-| Wirken | 225 | Enterprise agent gateway (channels, vault, sandbox, audit) | 222→225★ (+3); gateway-local guarantees, not portable identity; pushed 2026-12-13 |
+| Bindu | 9898 | Identity + A2A + auth + payments platform | Eleventh consecutive star decline (-19; forks 657→656); pushed 2026-12-20 — first push since 2026-12-04, PyPI at 2026.48.4; `did:bindu` appears platform-administered, not a decentralized root of authority |
+| Urbit | 3633 / 80 | Personal server OS + P2P network + Urbit ID | High-traction protocol/substrate incumbent; +1/+1★; pushed 2026-12-18 / 2026-12-19 |
+| ANP | 1503 | Open agent communication protocol suite | High-visibility protocol/spec leader; +3; pushed 2026-12-17 |
+| ThunderID | 750 | LF-governed IAM stack (agents as first-class identities) | OAuth 2.1/OIDC/SAML/AuthZEN + OpenID4VCI/VP wallet bridge, MCP/A2A authz, PQ-safe; MOSIP/eSignet adopter; 741→750★ (+9); stable v1.1.2 (2026-12-16), v2.0.0-m3 tagged 2026-12-18; operator-run IdP root, not a DID method |
+| Attestix | 608 | Compliance + credentials + MCP | ⚠️ Spike unwind continues (609→608★, -1); signed-evidence/governance framing; pushed 2026-12-18 |
+| Agent-Safe Pipeline | 650 | Authorization boundary / execution gating | ✅ Flat at 650★ — fifth consecutive non-growth cycle; pushed 2026-12-20; installable execution-authority gateway; decision authority is a closed hosted service |
+| AgentConnect | 360 | ANP SDK / DID-WBA auth | Primary language Rust; 362→360★ (-2); no push since 2026-11-13 |
+| AgenticMail | 273 | Email/SMS/phone-call infra | Strongest adjacent transport traction; +4; pushed 2026-12-10 |
+| Wirken | 226 | Enterprise agent gateway (channels, vault, sandbox, audit) | 225→226★ (+1); gateway-local guarantees, not portable identity; pushed 2026-12-18 |
 | MolTrust | N/A | Commercial trust infrastructure (identity, VC, reputation, mandates, audit) | Most mature centralized commercial rival; AAE draft holds at -03; API/pricing unchanged |
-| Merit Systems | 543 / 521 / 409 | Agentic commerce: x402/MPP discovery explorers + AgentCash agent wallet | Added 2026-12-16 (ad-hoc): a16z-backed product house; x402scan registry/MCP + AgentCash USDC wallet; no DID/VC layer — reputation is explorer-derived transaction history; bridge candidate for payment/discovery rails |
-| Agent Passport System | 157 | Delegation enforcement + signed receipts | Direct authority/receipt benchmark; flat at 157★ (forks flat 63 — spike holds a third week), pushed 2026-12-11; IETF draft advanced -04 → -06 (2026-12-11) |
-| Agentic Identity Broker (AIB) | 85 | OAuth2/MCP delegation + consent broker | Zalando-incubated, internal production use claimed; 86→85★ (-1); operator/broker authority model; pushed 2026-12-13 |
-| OpenA2A AIM | 73 | Agent IAM (Ed25519 identity, capability grants, audit) | Front-runner of the agent-IAM cluster; 72→73★ (+1); pushed 2026-12-13 |
-| Ianua | 26 | Self-hosted IdP + access gateway | Flat at 26★: per-agent key pairs, only-narrowing borrowed access, spend caps, fail-closed audit; no push since 2026-11-22 |
+| Merit Systems | 543 / 524 / 409 | Agentic commerce: x402/MPP discovery explorers + AgentCash agent wallet | a16z-backed product house; OpenInstinct +3, echo/x402scan flat; no DID/VC layer — reputation is explorer-derived transaction history; bridge candidate for payment/discovery rails; x402scan tRPC stats endpoint moved (old path 404s) |
+| Agent Passport System | 161 | Delegation enforcement + signed receipts | Direct authority/receipt benchmark; 157→161★ (+4 — plateau breaks upward; forks flat 63 a fourth week), pushed 2026-12-20; IETF draft holds at -06 (2026-12-11) |
+| Agentic Identity Broker (AIB) | 85 | OAuth2/MCP delegation + consent broker | Zalando-incubated, internal production use claimed; flat at 85★; operator/broker authority model; pushed 2026-12-20 |
+| OpenA2A AIM | 73 | Agent IAM (Ed25519 identity, capability grants, audit) | Front-runner of the agent-IAM cluster; flat at 73★; pushed 2026-12-20 |
+| Ianua | 28 | Self-hosted IdP + access gateway | 26→28★ (+2); per-agent key pairs, only-narrowing borrowed access, spend caps, fail-closed audit; pushed 2026-12-18 — push drought broken |
 | SIQ Agent Security | 51 | Agent/skill runtime authorization + enterprise control plane | Flat at 51★; pushed 2026-12-01 |
-| decern | 14 | Deterministic authorization kernel + tamper-evident ledger | Flat at 14★, pushed 2026-12-13 |
-| Grantex | 34 | Delegated auth + commerce audit | High-signal authorization/commercial-action layer; flat at 34★, pushed 2026-12-11 |
-| Chancery | 26 | Agent IdP + MCP enforcement | Inactive: flat at 26★, no commit since 2026-07-21 (nineteenth stalled-push cycle) |
-| AgentValet | 2 | IGA + credential governance + MCP proxy | Flat at 2★; pushed 2026-11-28; enterprise governance benchmark: AIMS, SPIFFE, AuthZEN, CIBA |
-| Agent Name Service (ANS) | 66 / 40 | Naming registry + transparency log + trust index | Implementation repo 61→66★ (+5), spec repo 39→40★ (+1); IETF-draft registry/SCITT-receipt pressure nearest Archon's registry layer; CA/DNS-anchored, not sovereign |
-| Grove Research / Delvetown | 11 / 3 | Agent society platform + agent↔principal attribution spec (ident.link) + private agent memory (atproto Spaces) | First atproto-native agent stack tracked; ident.link explicitly informational (no authorization); Spaces ACL'd, not E2EE; at_mcp pushed 2026-12-12 |
+| decern | 14 | Deterministic authorization kernel + tamper-evident ledger | Flat at 14★, pushed 2026-12-19 |
+| Grantex | 34 | Delegated auth + commerce audit | High-signal authorization/commercial-action layer; flat at 34★, pushed 2026-12-20 |
+| Chancery | 26 | Agent IdP + MCP enforcement | Inactive: flat at 26★, no commit since 2026-07-21 (twentieth stalled-push cycle) |
+| AgentValet | 2 | IGA + credential governance + MCP proxy | Flat at 2★; pushed 2026-12-16; enterprise governance benchmark: AIMS, SPIFFE, AuthZEN, CIBA |
+| Agent Name Service (ANS) | 76 / 40 | Naming registry + transparency log + trust index | Implementation repo 66→76★ (+10 — biggest mover this cycle), spec repo flat at 40★; IETF-draft registry/SCITT-receipt pressure nearest Archon's registry layer; CA/DNS-anchored, not sovereign |
+| Grove Research / Delvetown | 11 / 3 | Agent society platform + agent↔principal attribution spec (ident.link) + private agent memory (atproto Spaces) | First atproto-native agent stack tracked; flat at 11/3★; at_mcp pushed 2026-12-19, ident.link 2026-12-18 |
 | AgentNexus | 10 | DID communication + workflow substrate | Collaboration/workflow watchlist item; no push since 2026-09-23 |
-| Kestrel Sovereign | 9 | Sovereign agent framework | Adjacent pressure on portable identity + memory + governance narrative; pushed 2026-12-13 |
-| Hedera / did:hedera | 36 / 27 / 69 | DID method + agent/payment/audit substrate | Direct DID competitor and high-signal adjacent enterprise rail; Agent Kit flat at 69★, pushed 2026-12-12 |
-| Soulverse | N/A | Agent governance + pre-execution validation | Institutional trust-protocol pressure; public SDK packages still 404 (twentieth week); `did:soul` decentralization still future-considered |
+| Kestrel Sovereign | 9 | Sovereign agent framework | Adjacent pressure on portable identity + memory + governance narrative; pushed 2026-12-20 |
+| Hedera / did:hedera | 36 / 27 / 69 | DID method + agent/payment/audit substrate | Direct DID competitor and high-signal adjacent enterprise rail; flat; Agent Kit pushed 2026-12-17 |
+| Soulverse | N/A | Agent governance + pre-execution validation | Institutional trust-protocol pressure; public SDK packages still 404 (twenty-first week); `did:soul` decentralization still future-considered |
 | AIP | 14 | Identity + trust + messaging | Partial overlap; flat at 14★ |
 | clawdentity | 9 | Messaging + identity fabric | Closest philosophical rival, slower recent movement |
-| Motebit | 6 | Sovereign runtime + receipts | Early but strategically relevant; 7→6★; pushed 2026-12-08 |
-| HelixID | 8 | DID/VC auth layer | Low traction, standards-aligned framing; pushed 2026-12-08 |
+| Motebit | 6 | Sovereign runtime + receipts | Early but strategically relevant; flat at 6★; pushed 2026-12-20 |
+| HelixID | 8 | DID/VC auth layer | Low traction, standards-aligned framing; pushed 2026-12-14 |
 | Agentic Airlock | 2 | OAuth trust/compliance layer | OAuth/compliance watchlist item; no push since 2026-09-25 |
 | Credat | 2 | Scoped credentials SDK | Practical authorization/delegation benchmark |
 | IDProva | 1 | Enterprise identity + audit receipts | Enterprise auditability angle |
-| A2AL | 1 | P2P discovery/networking | Early decentralized communication watchlist |
+| A2AL | 1 | P2P discovery/networking | Early decentralized communication watchlist; pushed 2026-12-16 |
 | Chorus | 2 | P2P encrypted communication | Early decentralized messaging watchlist |
 | payelink | 2 | DID SDK | Narrow identity component |
 | agent-did | 0 | DID + VC toolkit | Direct standards competitor, low traction |
@@ -79,7 +80,7 @@ permalink: /research/archon-competitive-analysis/executive-summary/
 1. Rewrite Archon's public one-liner around **sovereign root authority + delegated action + MCP/API enforcement + signed receipts + payment-aware settlement**.
 2. Publish direct comparisons covering `did:cid` vs APS gateway enforcement, `did:bindu`, Urbit ID/Azimuth, did:wba, `did:hedera`, enterprise IdP/IGA control planes (AgentValet, Ianua, ThunderID), and incumbent-backed MCP delegation brokers (Zalando AIB) — including installable gateway verdict services (Agent-Safe Pipeline, SIQ Agent Security) alongside kernels (decern).
 3. Build a small demo around capability issuance, delegated action, MCP gateway/service enforcement, Soulverse-style pre-execution validation, and verifiable receipt.
-4. Treat APS, Agent-Safe Pipeline, SIQ Agent Security, AgentValet, Soulverse, and Bindu as the clearest near-term authority/platform bridge narratives; ThunderID, Wirken, AIB, and Ianua as the gateway/broker/IdP bridge narratives; AgentNexus and Urbit as workflow/sovereign-compute bridge narratives; AgenticMail as transport; Hedera HCS/x402 as optional audit/payment; Airlock/Grantex/OpenA2A AIM as enterprise authorization/compliance patterns.
+4. Treat APS, Agent-Safe Pipeline, SIQ Agent Security, AgentValet, Soulverse, and Bindu as the clearest near-term authority/platform bridge narratives; ThunderID, Wirken, AIB, and Ianua as the gateway/broker/IdP bridge narratives; ANS as the registry/transparency-log contrast narrative; AgentNexus and Urbit as workflow/sovereign-compute bridge narratives; AgenticMail as transport; Hedera HCS/x402 as optional audit/payment; Airlock/Grantex/OpenA2A AIM as enterprise authorization/compliance patterns.
 5. Track Bindu, Wirken, AIB, Ianua, OpenA2A AIM, ThunderID, APS, Agent-Safe Pipeline, SIQ Agent Security, decern, AgentValet, ANS, Grove Research / Delvetown (at_mcp + ident.link), Soulverse, MolTrust, Merit Systems, AgentNexus, Kestrel, Airlock, AgenticMail, Hedera, Grantex, Attestix, Motebit, Credat, HelixID, IDProva, A2AL, Chorus, and Digital Bazaar during the next sweep.
 
-> Full details, matrices, and strategic framing live in [the main report](/research/archon-competitive-analysis/). Change notes for this sweep are in the [2026-12-13 refresh](/research/archon-competitive-analysis/2026-12-13-refresh/); the ad-hoc Merit Systems addition is in the [2026-12-16 refresh](/research/archon-competitive-analysis/2026-12-16-refresh/).
+> Full details, matrices, and strategic framing live in [the main report](/research/archon-competitive-analysis/). Change notes for this sweep are in the [2026-12-20 refresh](/research/archon-competitive-analysis/2026-12-20-refresh/).
